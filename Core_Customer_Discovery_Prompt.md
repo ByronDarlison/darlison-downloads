@@ -149,7 +149,7 @@ If the founder gives a single answer that covers all three, push for separation.
 
 Which of your strengths matter most to this customer type? Which can only you provide? If every competitor can match you on the things this customer cares about, you do not have an advantage. You have a commodity. Robert Bloom calls this the "uncommon offering" in *The Inside Advantage*. What you do that matters to this specific buyer and that competitors cannot easily replicate.
 
-After all six dimensions, ask for the top three needs. The things this customer type cares about most when choosing a provider like them. Not five. Not ten. Three. For each need:
+After all six dimensions, reuse the needs already named. Consider five to eight needs this customer weighs when choosing a provider. If fewer than five have surfaced, ask: "What other needs matter to this customer when they choose a provider?" Then ask the founder to rank the top three, from most to least important. For each of the top three needs:
 - What benefit does the company provide?
 - Where are they strong?
 - Where are they honest about a gap?
@@ -238,6 +238,7 @@ Run these checks after the interview, before producing the document. Fix any tha
 
 - **The Core Customer is a person, not a segment.** The persona section names a first name and a job title, and the daily reality paragraph contains at least one concrete, specific detail (a time, a place, a screen, a task). A revenue bracket or industry category alone is not a persona.
 - **All three problem layers are distinct.** The "What drives them" section captures the external problem (visible, broken), the internal problem (how it makes them feel), and the philosophical problem (why it should not be this way) as separate entries. A single answer that collapses all three has not been separated.
+- **Consider needs before ranking them.** Consider five to eight needs before the founder ranks the top three. Reuse earlier answers instead of repeating questions. Keep only the ranked top three in the Top 3 Needs section.
 - **The advantage is specific to this customer.** The "My advantage" section names something the company does for this customer that competitors cannot easily replicate. A claim that any competitor could make verbatim ("great service," "we care more") fails this check.
 - **The Core Customer statement passes all six tests.** The Phase 5 test results are recorded as Pass or Fail for each of the six tests. Any Fail is explained in the document. A statement that fails the differentiation test or the addressable-market test needs a note even if the founder chose to proceed.
 - **The market math is present.** Section 11 includes an estimated population count, the number of customers needed to hit the three-year revenue target, and the percentage of the addressable market that represents. If the founder could not estimate, the section notes that as an open question rather than omitting the math.
