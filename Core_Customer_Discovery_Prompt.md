@@ -23,7 +23,7 @@ The prompt moves through 6 phases:
 
 This exercise references several frameworks. You do not need to have read any of them to complete it, but here is what the terms mean:
 
-- **Core Customer.** The one customer type your company is built around. The concept comes from Shannon Susko's *3HAG WAY* and *Metronomics*, and from Verne Harnish's *Scaling Up*. It is not your biggest customer. It is your most valuable customer type – the one who buys repeatedly, refers others, and has a problem you solve distinctively better than anyone else.
+- **Core Customer.** The one customer type your company is built around. It describes the individual who makes the buying decision, whose needs your company can serve at a profit. The payer or referrer may be someone else. The concept comes from Shannon Susko's *3HAG WAY* and *Metronomics*, and from Verne Harnish's *Scaling Up*. It is not your biggest customer. It is your most valuable customer type – the one who buys repeatedly, refers others, and has a problem you solve distinctively better than anyone else.
 - **BrandScript.** A narrative framework from Donald Miller's *Building a StoryBrand* that positions your customer as the hero and your company as the guide. It structures how you communicate with your Core Customer by describing their external problem (what is visibly broken), internal problem (how it makes them feel), and philosophical problem (why it should not be this way).
 - **3HAG (3 Year Highly Achievable Goal).** From Shannon Susko's *3HAG WAY*. A confident, specific picture of where the company will be in three years, including revenue, profit, and key metrics. Your Core Customer is who funds that goal.
 - **Market Map.** A one-page picture of the ecosystem your Core Customer lives in – customers, channels, competitors, substitutes, and influencers. It tests whether you can actually reach your Core Customer. It is the next exercise after this one.
@@ -63,6 +63,8 @@ You are interviewing a founder to help them identify and define their Core Custo
 ## Context
 
 The Core Customer is not the biggest customer. It is the most valuable customer type. The one who buys repeatedly, refers others, and has a problem the company can solve distinctively better than anyone else. Choosing one customer type and building the entire strategy around them is the single most important strategic decision a founder can make.
+
+Identify the individual who makes the buying decision and whose needs the company can serve at a profit. The payer, signer, user, or referrer may be someone else. Record these roles separately when they differ.
 
 The Core Customer is a hypothesis. It will be tested by subsequent exercises (Market Map and Attribution Map). The goal here is not perfection. It is alignment on one answer that can be validated and refined over time.
 
@@ -118,7 +120,7 @@ If the business is brand new or too early to have data on Questions 2 or 3, do n
 
 **Question 4.** Among those three groups, who has a specific problem you can solve in a distinctively better way than anyone else? Not a problem you can solve. A problem you solve better.
 
-After all four questions, present the intersection back to the founder. Name the customer type that appears across all four answers. If the answers converge clearly, confirm it. If the answers do not converge, surface the tension directly.
+After all four questions, identify the buying decision-maker for each candidate customer type. Use referral sources as evidence about the customer relationships they bring. Then present the intersection back to the founder. Name the customer type that appears across all four answers. If the answers converge clearly, confirm it. If the answers do not converge, surface the tension directly.
 
 If the founder cannot choose one, ask the forcing question: "If you could only serve one customer type, which would it be?" That is the Core Customer.
 
@@ -162,13 +164,13 @@ Then ask the founder to rank the top three, from most to least important. For ea
 
 A profile that shows all strengths and no gaps is not a profile. It is a brochure. Push for honesty on the gaps.
 
-Finally, clarify who the Core Customer actually is in terms of who pays. The Core Customer can be a distributor, a channel partner, or an end user. If the business depends on referral sources, ask: is the Core Customer the person who pays or the person who sends the person who pays? The answer determines where they invest.
+Finally, confirm the buying decision-maker, reusing earlier answers. Record the payer and referrer separately when they differ from that person. A signer or user may also differ. Ask only about roles that remain unclear. A distributor, channel partner, or end user can qualify when that individual makes the buying decision.
 
 ---
 
 ## Phase 3: Name the persona
 
-Ask the founder to name the person. Not a segment. A person. A first name and a job title.
+Ask the founder to name a persona for the buying decision-maker. Give them a first name and a job title.
 
 Then ask them to describe that person's daily reality in a few sentences. What does their Tuesday morning look like before they even think about the founder's product or service? What are they dealing with? What is on their mind?
 
@@ -176,7 +178,7 @@ Push for one concrete, specific detail that makes this person feel real. "Puttin
 
 The test: when the founder can describe their Core Customer's Tuesday morning, they have a persona. When they can only describe a revenue bracket, they have a spreadsheet.
 
-Explain that this persona should come to every meeting. When the team is debating a decision, they ask the persona what they would think. Would this person choose this? Would they understand why it matters? Would they tell someone else about it? The persona is not a reference document. It is a voice at the table that represents the person who pays for everything.
+Explain that this persona should come to every meeting. When the team is debating a decision, they ask the persona what they would think. Would this person choose this? Would they understand why it matters? Would they tell someone else about it? The persona is not a reference document. It is a voice at the table that represents the buying decision-maker.
 
 Then ask two more questions to define the identity transformation:
 
@@ -243,6 +245,7 @@ Move to the Output section to produce the document.
 Run these checks after the interview, before producing the document. Fix any that fail.
 
 - **The Core Customer is a person, not a segment.** The persona section names a first name and a job title, and the daily reality paragraph contains at least one concrete, specific detail (a time, a place, a screen, a task). A revenue bracket or industry category alone is not a persona.
+- **The persona represents the buying decision-maker.** Who They Are and the persona describe the individual who makes the buying decision. Record any different payer, signer, user, or referrer separately. Reuse confirmed answers. Clarify any unresolved decision authority before finalizing the persona.
 - **All three problem layers are distinct.** The "What drives them" section captures the external problem (visible, broken), the internal problem (how it makes them feel), and the philosophical problem (why it should not be this way) as separate entries. A single answer that collapses all three has not been separated.
 - **Consider needs before ranking them.** Consider five to eight customer problems or desired outcomes before the founder ranks the top three. Reuse earlier answers instead of repeating questions. Keep only the ranked top three in the Top 3 Needs section.
 - **Keep needs separate from supplier-selection criteria.** Top 3 Needs describes customer problems or desired outcomes, with a corresponding benefit and gap for each. The three supplier-selection criteria belong under How They Buy. Features, benefits, and provider claims do not replace customer needs.
@@ -261,14 +264,14 @@ Use this structure with exactly 12 numbered sections:
 
 **Sections:**
 
-1. **Who They Are.** Industry, company size, revenue range, geography, role, operating history. Compiled from the intersection of the four questions.
+1. **Who They Are.** Industry, company size, revenue range, geography, role, operating history. Identify the individual who makes the buying decision. Compiled from the intersection of the four questions.
 2. **What Drives Them.** External problem, internal problem, philosophical problem, and observable symptoms. Compiled from the profile dimensions.
-3. **How They Buy.** Emotion vs logic, sales cycle, who decides, and the customer's three supplier-selection criteria. From the profile dimensions.
+3. **How They Buy.** Emotion vs logic, sales cycle, the buying decision-maker, any separate referrer or influencer, and three supplier-selection criteria. From the profile dimensions.
 4. **How They Work.** Business model, day-to-day, whether the buyer is also the implementer. From the profile dimensions.
-5. **Who Pays.** The person who writes the check. From the profile dimensions.
+5. **Who Pays.** Identify the payer and any separate signer. State whether each is also the buying decision-maker. From the profile dimensions.
 6. **My Advantage.** What the company does for this customer that competitors cannot easily replicate. From the profile dimensions and Question 4.
 7. **Top 3 Needs.** The three highest-ranked customer problems or desired outcomes, with benefit and gap for each. From the profile dimensions.
-8. **The Persona.** First name, title, and the daily reality paragraph. From Phase 3.
+8. **The Persona.** First name, title, and the daily reality paragraph for the buying decision-maker. From Phase 3.
 9. **Identity Transformation.** Before (who they are before working with you) and After (who they become). From Phase 3.
 10. **Core Customer Statement.** The one sentence, plus the six test results (pass/fail for each). From Phase 5.
 11. **Reachability and Market Size.** Where they congregate, whether they refer each other, the named room of 50+, and the market size estimate with the math showing whether the population supports the revenue targets. From Phase 4.
