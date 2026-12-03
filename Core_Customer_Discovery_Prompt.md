@@ -292,7 +292,7 @@ At the end of the document, include:
 
 - Save the document as `core-customer-[company]-[date].md` so you can find it again.
 - Review the Core Customer profile at every meeting. Not rebuild. Review. Has anything changed?
-- Once a year, rebuild it from scratch. Do not update the old one. Start blank.
+- At annual planning, review the Core Customer profile against current customer evidence. Challenge last year's assumptions. Rebuild only when new evidence changes the customer choice or ranked needs. Keep the existing profile when those still hold.
 - The test of whether the profile is alive: when someone proposes a new initiative, does someone ask "does this serve the Core Customer?"
 - For the full explanation of how the Core Customer fits into the operating system, read the article at darlison.com.
 - Review the document with your coach or advisor. Once finalized, add the Core Customer profile to your team's system of record so the team has a single source of truth.
