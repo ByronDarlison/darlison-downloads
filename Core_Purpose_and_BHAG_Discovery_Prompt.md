@@ -275,7 +275,7 @@ When both Core Purpose and BHAG are locked in, the document contains, in order:
 Core Purpose and BHAG are not documents to file away. They are the foundation for every strategic decision the company makes. Here is how to put them to work:
 
 - Save the document as `core-purpose-bhag-[company]-[date].md` so you can find it again.
-- **Review cadence.** Revisit Core Purpose annually during the annual planning session. It should not change often, but it should be tested. BHAG should be reviewed quarterly to confirm the company's strategy is still driving toward it.
+- **Review cadence.** At each quarterly planning meeting, read the Core Purpose aloud and confirm it still reflects why the company exists. At the annual meeting, use Simon Sinek's Golden Circle. Have each leader write what the company does, how it does it, and why it does it. Compare the team's agreed Why with the current Core Purpose and revise it only if needed. Review the BHAG quarterly to confirm the company's strategy is still driving toward it.
 - **Decision filter.** When evaluating new opportunities, partnerships, or strategic shifts, test them against Core Purpose. If a decision does not serve the purpose, it requires an explicit reason to proceed.
 - **Team alignment.** Use Core Purpose as the opening frame for quarterly and annual planning sessions. Every team member should be able to state it from memory.
 - **Hiring.** Include Core Purpose in the hiring process. Candidates who are not drawn to the purpose will not stay through the hard parts.
