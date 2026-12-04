@@ -36,7 +36,7 @@ Where your output appears depends on the AI. Save the conversation or download t
 
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
-**Intellectual attribution.** The 3HAG was created by Shannon Susko and is described in *3HAG WAY* and *Metronomics*. The Sprint Lane concept was adapted from Verne Harnish's 13-week race in *Mastering the Rockefeller Habits*. The BHAG concept comes from Jim Collins. The structural tension concept comes from Robert Fritz's *The Path of Least Resistance*. What follows is my interpretation and application of these frameworks. Where I deviate from the canon, it is deliberate and marked in the interview: the profit margin line beside revenue and cash at every horizon, one named owner on every line, and a measure of success on each priority are my additions. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
+**Intellectual attribution.** The 3HAG was created by Shannon Susko and is described in *3HAG WAY* and *Metronomics*. The Sprint Lane concept was adapted from Verne Harnish's 13-week race in *Mastering the Rockefeller Habits*. The BHAG concept comes from Jim Collins. The structural tension concept comes from Robert Fritz's *The Path of Least Resistance*. What follows is my interpretation and application of these frameworks. Where I deviate from the canon, it is deliberate and marked in the interview: the profit margin line beside revenue and cash at every horizon, one named owner on every line, a measure of success on each annual priority, and an optional Success extension on each quarterly priority are my additions. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
 
 The table below is for our test harness, not for you.
 
@@ -73,7 +73,7 @@ Widgets are the nonfiscal things that flow through the business: leads, contract
 
 **QHAG roll-up types.** Each fiscal row and each widget accumulates differently. Revenue flows (adds up across months). Cash is a stock (end-of-quarter balance). Profit margin is blended (revenue-weighted across the three months). Each widget is either flow or stock; the founder chooses. The quarter total is computed from the roll-up type, not entered directly.
 
-**Structured measure.** Each priority has a metric, target value and achieved-by date. For 1HAG, the work has its own due date and the baseline is optional. QHAG Success is optional. When the team supplies it, record the metric, target and achieved-by date, and the current value only if it helps. Do not drop the done-by date because Success is omitted. Prefer a critical number already tracked by a function on the KFFM.
+**Structured measure.** Each annual priority has a metric, target value and achieved-by date. The work has its own due date and the baseline is optional. QHAG Success is optional in every question, test, example and closing check. When the team supplies it, record the metric, target and achieved-by date, and the current value only if it helps. A quarterly priority may have no Success, Success without a current value, or Success with a current value. Do not drop the done-by date because Success is omitted. Prefer a critical number already tracked by a function on the KFFM.
 
 **Sprint orientation.** The sprint table has weeks as rows (13 rows) and priorities as columns. Weeks-as-rows, priorities-as-columns is the canonical orientation: each priority's column is its lane, read top to bottom through the 13 weeks. Every cell carries a deliverable. There are no blank cells and no no-deliverable marker.
 
@@ -232,7 +232,7 @@ Method checks:
 3. **Widgets are consistent across all horizons and reconcile to the fiscal targets.** Match widgets across horizons. If the same company-wide head count appears as a widget in an adjacent horizon, match it to the separate 1HAG Head count row. Check that their numbers reconcile: a 1HAG rate is consistent with the 3HAG trajectory and the QHAG targets. At each horizon the widget quantities times the revenue and cost each widget carries must land on that horizon's fiscal targets; if they do not, the mismatch is flagged in Section 5. Where a KFFM was provided, the widgets match the KFFM; where a Profit/X was provided, the X is a tracked widget.
 4. **Every target and priority has one owner.** Include each widget and annual head count. Apply the owner rule and flag ownership concentration in Section 5 when one person owns more than two priorities.
 5. **The targets are complete.** The 3HAG, 1HAG and QHAG include revenue, profit margin, cash and widgets. The 1HAG also includes a separate year-end head count target.
-6. **Every priority has a dated success measure.** The 1HAG shows when the work is due and when the metric must hit its target. Show the annual baseline when supplied. The QHAG retains its four-part measure. Note in Section 5 when a metric falls outside the KFFM critical numbers.
+6. **Dated success measures match the horizon.** Every 1HAG priority shows when the work is due and when the metric must hit its target. Show the annual baseline when supplied. Every QHAG priority has a done-by date. Accept all three Success states: omitted, present without a current value, and present with metric, target, achieved-by date and current value. When Success is present, require metric, target and achieved-by date. Do not fail a priority that omits Success or omits only the current value. Note in Section 5 when a supplied metric falls outside the KFFM critical numbers.
 7. **The stated top concern is covered.** If the founder named a number one issue and no priority addresses it, the gap is flagged in Section 5.
 
 Shape checks on the data blocks:
@@ -244,7 +244,7 @@ Shape checks on the data blocks:
 12. **Connections.** Every 1HAG priority has one valid `connection_type` and its corresponding nonempty `connection`. Check capability and differentiator text against the agreed source. Check lever and operating reasons against the team's stated need. Every QHAG priority names an annual priority verbatim.
 13. **QHAG roll-up totals.** Revenue total = m1 + m2 + m3. Cash total = m3. Profit margin total = round((p1*r1 + p2*r2 + p3*r3) / (r1+r2+r3), 1). Each widget total follows its roll-up type.
 14. **Sprint completeness.** Exactly 13 week entries per lane, one lane per QHAG priority, and exactly 13 weekly widget targets. Every cell carries a non-empty deliverable. No none marker, no blank cell.
-15. **Complete blocks.** Fill all required fields with real values from the interview. Include optional fields when supplied. An unknown annual baseline is omitted. Every emitted value is nonblank and non-null.
+15. **Complete blocks.** Fill all required fields with real values from the interview. Include optional fields when supplied. An unknown annual baseline is omitted. An omitted QHAG Success is absent. An omitted current value is absent inside a present Success. Every emitted value is nonblank and non-null.
 16. **Period dates.** Every period_end is a real calendar date in YYYY-MM-DD format. None appears as a table row.
 
 ## Output
@@ -574,7 +574,7 @@ No other keys are allowed.
     {
       "priority": "Document and deploy the Revenue Engine playbook across all active client engagements",
       "owner": "Priya",
-      "done_by": "2026-08-31",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Client engagements running on the documented playbook",
         "target": "22 of 22",
@@ -713,7 +713,7 @@ No other keys are allowed.
     {
       "priority": "Launch the referral program and generate the first 4 qualified introductions",
       "owner": "Elena",
-      "done_by": "2026-08-31",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Qualified referral introductions booked this quarter",
         "current": "0",
@@ -725,8 +725,19 @@ No other keys are allowed.
     {
       "priority": "Deploy the Revenue Engine playbook to the first 10 active client engagements",
       "owner": "Priya",
-      "done_by": "2026-09-15",
+      "done_by": "2026-09-30",
       "connection": "Document and deploy the Revenue Engine playbook across all active client engagements"
+    },
+    {
+      "priority": "Hold the weekly delivery review for all 13 weeks",
+      "owner": "Marcus",
+      "done_by": "2026-09-30",
+      "measure": {
+        "metric": "Weekly delivery reviews held",
+        "target": "13",
+        "date": "2026-09-30"
+      },
+      "connection": "Hire and onboard two senior delivery consultants"
     }
   ]
 }
@@ -851,6 +862,47 @@ No other keys are allowed.
       },
       {
         "deliverable": "Q3 playbook retrospective held; 10 clients live confirmed"
+      }
+    ],
+    [
+      {
+        "deliverable": "Weekly delivery review agenda signed off"
+      },
+      {
+        "deliverable": "Review roster and decision log created"
+      },
+      {
+        "deliverable": "Week 3 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 4 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 5 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 6 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 7 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 8 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 9 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 10 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 11 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "Week 12 delivery review held and decisions logged"
+      },
+      {
+        "deliverable": "13th weekly delivery review held and the quarter log closed"
       }
     ]
   ]
