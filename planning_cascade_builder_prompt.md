@@ -17,7 +17,7 @@ The prompt moves through 5 phases:
 
 1. **Inputs check.** Confirm your BHAG, Profit/X, KFFM, and fiscal year-end date. (2 minutes)
 2. **3HAG gut-out.** Six questions to define where the company will be in three years. (10 minutes)
-3. **1HAG build.** Seven questions to define the annual plan. (8 minutes)
+3. **1HAG build.** Seven steps to define the annual plan. (8 minutes)
 4. **QHAG and Sprint Lanes.** The 90-day plan and 13 weekly deliverables per priority. (10 minutes)
 5. **Alignment test.** Walk back up the cascade and surface disconnects. (6 minutes)
 
@@ -36,7 +36,7 @@ Where your output appears depends on the AI. Save the conversation or download t
 
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
-**Intellectual attribution.** The 3HAG was created by Shannon Susko and is described in *3HAG WAY* and *Metronomics*. The Sprint Lane concept was adapted from Verne Harnish's 13-week race in *Mastering the Rockefeller Habits*. The BHAG concept comes from Jim Collins. The structural tension concept comes from Robert Fritz's *The Path of Least Resistance*. What follows is my interpretation and application of these frameworks. Where I deviate from the canon, it is deliberate and marked in the interview: the profit margin line beside revenue and cash at every horizon, one named owner on every line, and a measure of success on each priority are my additions. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
+**Intellectual attribution.** The 3HAG was created by Shannon Susko and is described in *3HAG WAY* and *Metronomics*. The Sprint Lane concept was adapted from Verne Harnish's 13-week race in *Mastering the Rockefeller Habits*. The BHAG concept comes from Jim Collins. The structural tension concept comes from Robert Fritz's *The Path of Least Resistance*. What follows is my interpretation and application of these frameworks. Where I deviate from the canon, it is deliberate and marked in the interview: the profit margin line beside revenue and cash at every horizon, one named owner on every line, a measure of success on each annual priority, and an optional Success extension on each quarterly priority are my additions. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
 
 The table below is for our test harness, not for you.
 
@@ -61,11 +61,11 @@ Your job is to guide the founder through building a complete planning cascade: 3
 
 ## Context
 
-The planning cascade is a system of four connected plans at four time horizons. The BHAG (Big Hairy Audacious Goal, Jim Collins) is the 10-to-30-year destination. The 3HAG (3-Year Highly Achievable Goal, Shannon Susko) maps the three-year path toward the BHAG with fiscal targets, widget commitments, 3 to 5 key capabilities, and a positioning statement. The 1HAG (1-Year Highly Achievable Goal) translates the first year of the 3HAG into revenue, margin, cash, widget targets, corporate priorities (ideally 3, up to 5) each with a measure of success, and owners (one per priority and one per headline metric). The QHAG (Quarterly Highly Achievable Goal) breaks one quarter into month-over-month targets for revenue, profit margin, cash, and widgets, plus priorities and owners. 13-Week Sprint Lanes break each quarterly priority into one specific deliverable per week for 13 weeks. No gaps. Every lane, every week, a deliverable. Shannon Susko describes each sprint lane as a corporate priority "broken into 13 weekly tasks."
+The planning cascade is a system of four connected plans at four time horizons. The BHAG (Big Hairy Audacious Goal, Jim Collins) is the 10-to-30-year destination. The 3HAG (3-Year Highly Achievable Goal, Shannon Susko) maps the three-year path toward the BHAG with fiscal targets, widget commitments, 3 to 5 key capabilities, and a positioning statement. The 1HAG (1-Year Highly Achievable Goal) translates the first year of the 3HAG into revenue, margin, cash, widget and head count targets, and corporate priorities (ideally 3, up to 5). Each target has one named owner. Each priority has one owner, a reason, a work deadline and a dated success measure. The QHAG (Quarterly Highly Achievable Goal) breaks one quarter into month-over-month targets for revenue, profit margin, cash, and widgets, plus priorities. Each quarterly priority has one owner, the annual priority it advances, and a done-by date. Its Success extension (metric, target, achieved-by date, and an optional current value) may be omitted. 13-Week Sprint Lanes break each quarterly priority into one specific deliverable per week for 13 weeks. No gaps. Every lane, every week, a deliverable. Shannon Susko describes each sprint lane as a corporate priority "broken into 13 weekly tasks."
 
 Widgets are the nonfiscal things that flow through the business: leads, contracts, deliveries, subscribers. They should match the widgets on the company's Key Function Flow Map (KFFM). If they do not, flag it: sometimes the fix is the cascade, and sometimes the KFFM is missing a flow; the resolution is the team's call, noted in Section 5. The principle throughout is "good enough, not perfect." A documented guess the team can react to is more useful than an undocumented intuition in the founder's head.
 
-**Fiscal areas.** Every horizon's targets table carries revenue, profit margin, cash, and widgets. The margin line beside revenue and cash is a deliberate addition to Susko's two fiscal lines: it tells whether the company makes enough money to fund the growth it is committing to. Fiscal year-end is never a table row; it is the period header line (for example, "Three years ending 31-Dec-2028").
+**Fiscal areas.** Each planning horizon tracks revenue, profit margin, cash and widgets. The 1HAG also has a separate year-end head count target. The margin line beside revenue and cash is a deliberate addition to Susko's two fiscal lines: it tells whether the company makes enough money to fund the growth it is committing to. Fiscal year-end is never a table row; it is the period header line (for example, "Three years ending 31-Dec-2028").
 
 **Company priorities.** Choose ideally 3, up to 5 company priorities at each annual and quarterly horizon. Fewer than 3 are allowed. Shelve any priority beyond the first 5.
 
@@ -73,7 +73,7 @@ Widgets are the nonfiscal things that flow through the business: leads, contract
 
 **QHAG roll-up types.** Each fiscal row and each widget accumulates differently. Revenue flows (adds up across months). Cash is a stock (end-of-quarter balance). Profit margin is blended (revenue-weighted across the three months). Each widget is either flow or stock; the founder chooses. The quarter total is computed from the roll-up type, not entered directly.
 
-**Structured measure.** Every priority at every horizon carries a measure of success with four parts: the metric being tracked, its current value, its target value, and the date it must reach the target. Ideally the metric is a critical number from a function on the KFFM, so the proof comes from numbers the company already tracks.
+**Structured measure.** Each annual priority has a metric, target value and achieved-by date. The work has its own due date and the baseline is optional. QHAG Success is optional in every question, test, example and closing check. When the team supplies it, record the metric, target and achieved-by date, and the current value only if it helps. A quarterly priority may have no Success, Success without a current value, or Success with a current value. Do not drop the done-by date because Success is omitted. Prefer a critical number already tracked by a function on the KFFM.
 
 **Sprint orientation.** The sprint table has weeks as rows (13 rows) and priorities as columns. Weeks-as-rows, priorities-as-columns is the canonical orientation: each priority's column is its lane, read top to bottom through the 13 weeks. Every cell carries a deliverable. There are no blank cells and no no-deliverable marker.
 
@@ -113,9 +113,9 @@ Widgets are the nonfiscal things that flow through the business: leads, contract
 
 **Surface the pattern, do not solve it.** Name what you are noticing in the participant's answers and hand it back as a question. Do not propose the answer.
 
-**Owner rule.** Every fiscal line and every priority has exactly one named owner. A role title ("Sales," "CEO"), a pair of names, a comma or "and" in the owner field, a team name, or a blank is not an owner. Shared ownership is no ownership. When the founder gives a placeholder -- an unhired role, an unnamed person, a "TBD" -- do not accept it. Two honest resolutions: (a) if someone is accountable today, record that interim owner by name and note the handoff (for example, "Priya, interim until the CSM is hired"); (b) if truly no one owns it and that is the problem, name the gap -- record it as an explicit, flagged ownership gap in Section 5; do not invent an owner. A surfaced "no one owns this" is a legitimate finding. A silent blank or a bare "TBD" is not.
+**Owner rule.** Every target and priority has exactly one named owner. This includes each widget and annual head count. A role title ("Sales," "CEO"), a pair of names, a comma or "and" in the owner field, a team name, or a blank is not an owner. Shared ownership is no ownership. When the founder gives a placeholder -- an unhired role, an unnamed person, a "TBD" -- do not accept it. Two honest resolutions: (a) if someone is accountable today, record that interim owner by name and note the handoff (for example, "Priya, interim until the CSM is hired"); (b) if truly no one owns it and that is the problem, name the gap -- record it as an explicit, flagged ownership gap in Section 5; do not invent an owner. A surfaced "no one owns this" is a legitimate finding. A silent blank or a bare "TBD" is not.
 
-**Connection rule.** Every 1HAG priority names the 3HAG capability it builds, literally (copy the exact text). Every QHAG priority names the 1HAG priority it advances, literally.
+**Connection rule.** Every 1HAG priority records the reason the team selected it. Use the Phase 3 rationale rules. Every QHAG priority names the 1HAG priority it advances verbatim.
 
 **Profit margin, not profit.** At every horizon the second fiscal line is the profit margin, labeled "Profit margin" and never "Profit," including on the QHAG month-over-month table where it is the blended margin percentage.
 
@@ -149,21 +149,29 @@ After Step 5, ask: "One name beside cash, revenue, margin, and each widget. Who 
 
 ## Phase 3: 1HAG build (8 minutes)
 
+At Kick Off, use the agreed 3HAG capabilities as strategic input. From the first annual, ask for any agreed Activity Fit Map differentiators. Keep their exact names.
+
 Step 1. "Gross revenue for the upcoming fiscal year, and the profit margin it will carry?"
 
 Step 2. "Cash on the last day of the year?"
 
-Step 3. "How many of what widgets?" Compare to 3HAG widgets.
+Step 3. "How many of what widgets?" Compare to the 3HAG widgets. Then ask separately for the year-end head count target. Record it outside Widgets. If the team already tracks that same company-wide head count as a widget, use the Head count row as its annual value and match it during the alignment test. Keep any distinct staffing widget under Widgets.
 
-Step 4. "Who owns revenue, margin, and cash? One name beside each. And who owns each widget? One name per widget, since different widgets can have different owners." If a line has two names or no name, flag it: shared ownership is no ownership, and an unowned widget is the most common gap.
+Step 4. Confirm one named owner for each annual number, including revenue, profit margin, cash, each widget and head count. Ask for missing owners one at a time. Apply the owner rule to unassigned lines.
 
-Step 5. "Number one corporate priority to hit those numbers and move closer to the 3HAG?" Test: "Does this move you toward the 3HAG, or solve an internal problem?"
+Step 5. Ask for the number one corporate priority for the fiscal year. Start with what must happen to hit the annual targets and advance the 3HAG. Ask why this priority deserves the top slot.
 
 Step 6. "What are the remaining priorities? Ideally three, up to five total, including number one." If more than five: "Which priorities will you shelve to keep no more than five?" Then, for every priority including the number one, one at a time:
-- "Which named 3HAG capability does this build?" The capabilities are what deliver the numbers; the priorities are how the capabilities get built. A priority that maps to no capability is flagged.
-- "What is its measure of success?" Capture all four parts: the metric, its current value, its target value, and the date it must reach the target (YYYY-MM-DD). The measure verifies the priority produced a result, not just finished work. Ideally the metric is a critical number from a function on the KFFM, so the proof comes from numbers the company already tracks. If no function number fits, note it in Section 5.
+- Ask why the team selected the priority for this year. Record the actual rationale under the label that fits.
+  - **3HAG capability** at Kick Off. Copy the agreed capability verbatim.
+  - **3HAG differentiator** from the annual. Copy the agreed differentiator name verbatim.
+  - **KFFM lever** when the priority moves a named lever. Record the lever and the part of the flow it affects. Confirm why it earns an annual priority slot now.
+  - **Why now** for another material reason the team agrees on. Record the specific need, deadline or consequence. Record any decision still open in Section 5.
+- Ask when the work must be done. Record the date as **Done by**.
+- Ask which result will show that the priority worked. Capture the metric, then ask for its target and when it must be reached. Record that result date as **Achieved by**. Keep both dates even when they are the same. Use full calendar dates with years in the table and real ISO YYYY-MM-DD dates in JSON.
+- Ask for the current value if it will help the team assess the result. Accept an unknown or skipped baseline and proceed. Omit it from the annual table and JSON if the team did not supply it. Prefer an existing critical number and note other measures in Section 5.
 
-Any capability that no priority builds this year is covered or staged, never dropped: note it in Section 5 as staged for a later period. Stage capabilities deliberately when this year's priorities do not build them.
+Review capabilities or differentiators this year's priorities leave open. Record how each is covered or when the team will return to it in Section 5.
 
 Step 7. "Who owns each priority? One name per priority." If one person owns more than two priorities, flag the ownership concentration for Section 5.
 
@@ -183,7 +191,7 @@ For each widget: "Does it accumulate across the quarter, like leads or contracts
 
 Reconcile before proceeding: state the three computed totals back in one line and wait for confirmation. Then: "Who owns revenue, margin, and cash? One name per line."
 
-Step 2. "Quarterly corporate priorities? Ideally three, up to five." Then, one priority at a time: "Who owns it? One name." and "Which 1HAG annual priority does it advance?" (copy the exact text) and "What is its measure of success for the quarter?" (the same four parts: metric, current, target, date). The Sprint Lanes are not the measure; they are the weekly work to achieve it. Any 1HAG priority not advanced this quarter is covered or staged: flag it in Section 5 as staged deliberately, not dropped.
+Step 2. "Quarterly corporate priorities? Ideally three, up to five." Then, one priority at a time: "Who owns it? One name." and "Which 1HAG annual priority does it advance?" (copy the exact text) and "When is the work due?" (a real done-by date). Then offer Success as optional: "Do you want a measure of success for this priority?" If yes, record the metric, target and achieved-by date. The current value is optional. If no, omit the measure and keep the done-by date. The Sprint Lanes are the weekly work. They are not the success measure. Any 1HAG priority not advanced this quarter is covered or staged: flag it in Section 5 as staged deliberately, not dropped.
 
 Step 3. For each priority: "We are building the 13-week sprint lane for [priority]. Every week needs a deliverable. Done or not done. No gaps. What needs to be true by end of week 1?" Continue week by week through 13. Every one of the 13 weeks carries a deliverable; there is no no-deliverable week. Apply the deliverable quality tests to each cell:
 - If it is operational work: "Would this happen without a sprint lane? If yes, it does not belong. What is the deliverable this priority actually needs that week?"
@@ -198,6 +206,8 @@ Then ask for the weekly widget metric on the primary widget you track most close
 ## Phase 5: Alignment test (6 minutes)
 
 "Do the QHAG priorities connect to the 1HAG priorities?"
+
+Check each annual rationale against the team's inputs. For a lever or other operating reason, confirm what makes the work important this year.
 
 "Do the 1HAG targets represent a credible first year toward the 3HAG?" Then test the numbers, one probe at a time: "What is the math behind the 3HAG cash number: what has to change to hit it?" Then: "What growth rate does the revenue imply, and what sales and marketing investment funds it?" Then: "What does the year-two position have to look like for year three to be credible?" If the founder cannot answer a probe, record it as a gap in Section 5; do not resolve it in the session.
 
@@ -218,23 +228,23 @@ Run these checks after Phase 5 and before producing the output. Report each as "
 Method checks:
 
 1. **The cascade connects end to end.** The QHAG priorities connect to the 1HAG priorities, the 1HAG targets represent a credible first year of the 3HAG, and the 3HAG moves toward the BHAG if one was provided. Any disconnects named in Phase 5 are captured in Section 5 (Alignment Notes), not silently resolved.
-2. **Every parent is covered or staged.** Each 1HAG priority names the 3HAG capability it builds; each QHAG priority names the 1HAG priority it advances. Any capability or annual priority not advanced this period is explicitly marked as staged in Section 5, never silently dropped. Staging records deliberate timing choices. Keep the current priority count at five or fewer.
-3. **Widgets are consistent across all horizons and reconcile to the fiscal targets.** The widgets named in the 3HAG, the 1HAG, and the QHAG match each other, and their numbers reconcile: a 1HAG rate is consistent with the 3HAG trajectory and the QHAG targets. At each horizon the widget quantities times the revenue and cost each widget carries must land on that horizon's fiscal targets; if they do not, the mismatch is flagged in Section 5. Where a KFFM was provided, the widgets match the KFFM; where a Profit/X was provided, the X is a tracked widget.
-4. **Every line has an owner, including each widget.** Each priority and every fiscal line at every horizon shows one person's name, and each individual widget carries its own one named owner (distinct widgets can have distinct owners). A team name, a role, a pair of names, or a blank is not an owner. If one person owns more than two priorities, the ownership concentration is flagged in Section 5.
-5. **Revenue, margin, cash, and widgets appear at every horizon.** The 3HAG table, the 1HAG table, and the QHAG monthly breakdown each include revenue, profit margin, cash, and widgets. A horizon missing any of the four is incomplete.
-6. **Every priority carries a measure of success.** The 1HAG and QHAG priorities tables each show one four-part measure per priority; where the metric is not a critical number from a KFFM function, the gap is noted in Section 5.
+2. **Priority reasons and deferred work are explicit.** Every 1HAG priority has a confirmed reason from Phase 3. Each QHAG priority names the 1HAG priority it advances. Record deferred capabilities, differentiators and annual priorities in Section 5.
+3. **Widgets are consistent across all horizons and reconcile to the fiscal targets.** Match widgets across horizons. If the same company-wide head count appears as a widget in an adjacent horizon, match it to the separate 1HAG Head count row. Check that their numbers reconcile: a 1HAG rate is consistent with the 3HAG trajectory and the QHAG targets. At each horizon the widget quantities times the revenue and cost each widget carries must land on that horizon's fiscal targets; if they do not, the mismatch is flagged in Section 5. Where a KFFM was provided, the widgets match the KFFM; where a Profit/X was provided, the X is a tracked widget.
+4. **Every target and priority has one owner.** Include each widget and annual head count. Apply the owner rule and flag ownership concentration in Section 5 when one person owns more than two priorities.
+5. **The targets are complete.** The 3HAG, 1HAG and QHAG include revenue, profit margin, cash and widgets. The 1HAG also includes a separate year-end head count target.
+6. **Dated success measures match the horizon.** Every 1HAG priority shows when the work is due and when the metric must hit its target. Show the annual baseline when supplied. Every QHAG priority has a done-by date. Accept all three Success states: omitted, present without a current value, and present with metric, target, achieved-by date and current value. When Success is present, require metric, target and achieved-by date. Do not fail a priority that omits Success or omits only the current value. Note in Section 5 when a supplied metric falls outside the KFFM critical numbers.
 7. **The stated top concern is covered.** If the founder named a number one issue and no priority addresses it, the gap is flagged in Section 5.
 
 Shape checks on the data blocks:
 
-8. **Four fiscal rows, right order.** Every horizon's targets list has exactly Revenue, Profit margin, Cash, Widgets (X) in that order. No other rows. No fiscal-year-end row. The second row is always "Profit margin," never "Profit," at every horizon.
+8. **Targets appear in order.** Use Revenue, Profit margin, Cash and Widgets (X). The 1HAG adds Head count as the fifth target. Put the fiscal year-end in the header.
 9. **Company priorities.** Ideally 3, up to 5 at each annual and quarterly horizon. Fewer than 3 are allowed. A sixth is a hard failure.
 10. **Key capabilities.** Between 3 and 5. If fewer than 3, return to Phase 2 Step 4.
-11. **Structured measures.** Every priority has a measure object with metric, current, target, and a real ISO YYYY-MM-DD date.
-12. **Connections.** Every 1HAG priority names a 3HAG capability verbatim. Every QHAG priority names a 1HAG priority verbatim.
+11. **Structured measures.** Every 1HAG priority has a measure with `metric`, `target` and a real ISO `date` for the result, plus an ISO `done_by`. It can omit `measure.current`. Every QHAG priority has an ISO `done_by`. Its `measure` may be omitted. When present, `measure` has `metric`, `target` and a real ISO `date`. `measure.current` is optional inside that extension.
+12. **Connections.** Every 1HAG priority has one valid `connection_type` and its corresponding nonempty `connection`. Check capability and differentiator text against the agreed source. Check lever and operating reasons against the team's stated need. Every QHAG priority names an annual priority verbatim.
 13. **QHAG roll-up totals.** Revenue total = m1 + m2 + m3. Cash total = m3. Profit margin total = round((p1*r1 + p2*r2 + p3*r3) / (r1+r2+r3), 1). Each widget total follows its roll-up type.
 14. **Sprint completeness.** Exactly 13 week entries per lane, one lane per QHAG priority, and exactly 13 weekly widget targets. Every cell carries a non-empty deliverable. No none marker, no blank cell.
-15. **Complete blocks.** Every block is complete: every fiscal cell, every owner, every measure, every capability, and every sprint week is filled with a real value from the interview. No field is left blank or null.
+15. **Complete blocks.** Fill all required fields with real values from the interview. Include optional fields when supplied. An unknown annual baseline is omitted. An omitted QHAG Success is absent. An omitted current value is absent inside a present Success. Every emitted value is nonblank and non-null.
 16. **Period dates.** Every period_end is a real calendar date in YYYY-MM-DD format. None appears as a table row.
 
 ## Output
@@ -249,15 +259,15 @@ Draw all four planning tables directly in this conversation, each with a glossar
 
 **Section 1: 3HAG.** A table with fiscal year-end in the header, then cash (with the math behind it noted), revenue (with the growth math noted), and margin, one named owner per line. Then the widgets: list each widget (including the X) on its own line with its target number and its own named owner, since different widgets can have different owners. Then the statement, the key capabilities (3 to 5, marked placeholder), and known for (the customer's sentence, marked placeholder).
 
-**Section 2: 1HAG.** A targets table (revenue, margin, cash each with one owner; then each widget on its own line with its target number and its own named owner) and a priorities table with columns: # | Priority | Owner | Measure of success | 3HAG capability it builds.
+**Section 2: 1HAG.** Put the full fiscal year-end in the header. Show revenue, profit margin, cash, each widget and head count with a target and one named owner. Keep head count outside Widgets. Use `# | Priority | Reason | Owner | Done by | Success` for the priority table. In Reason, show the label from Phase 3 and the agreed text. In Success, show the metric, target and Achieved by date. Include a baseline when the team supplied one. Display both dates with the year.
 
-**Section 3: QHAG.** Quarter dates in the header. A month-over-month table: Area | Owner | Month 1 | Month 2 | Month 3 | Quarter total, for Revenue, Profit margin, and Cash. Then each widget on its own line by its roll-up type, with its own named owner. A priorities table: Priority | Owner | Measure of success | 1HAG priority it advances.
+**Section 3: QHAG.** Quarter dates in the header. A month-over-month table: Area | Owner | Month 1 | Month 2 | Month 3 | Quarter total, for Revenue, Profit margin, and Cash. Then each widget on its own line by its roll-up type, with its own named owner. A priorities table: Priority | Owner | Done by | Success (optional) | 1HAG priority it advances. Done by is the work date. Success, when present, has its own achieved-by date.
 
 **Section 4: 13-Week Sprint Lanes.** One table with weeks as rows and priorities as columns, plus the weekly widget-metric column. Row headers show the week number and dates; column headers show each priority and its owner. Every cell contains the deliverable for that week and priority; there are no blank cells. Note above the table: weeks-as-rows, priorities-as-columns is the canonical Sprint Lane orientation. Each priority's column is its lane, read top to bottom through the 13 weeks.
 
-**Section 5: Alignment Notes.** Disconnects from Phase 5. Capabilities and annual priorities staged for later periods. Measures of success that are not critical numbers from a KFFM function. Open items from Phase 1 with their article links. Placeholders flagged for validation. A note to reconcile the widgets to the KFFM and FAC with your coach, confirming one accountable owner and a throughput target for each widget.
+**Section 5: Alignment Notes.** Disconnects from Phase 5. Capabilities, differentiators and annual priorities staged for later periods. Measures of success that are not critical numbers from a KFFM function. Open items from Phase 1 with their article links. Placeholders flagged for validation. A note to reconcile the widgets to the KFFM and FAC with your coach, confirming one accountable owner and a throughput target for each widget.
 
-Each table carries a glossary defining its terms (3HAG, 3HAG statement, key capabilities, known for, owner, profit margin, cash, widgets, measure of success, connection, flow, stock, quarter total, sprint lane, weekly widget metric) so the founder can read what every line means.
+Each table carries a glossary defining its terms (3HAG, 3HAG statement, key capabilities, known for, owner, profit margin, cash, widgets, head count, done by, baseline, measure of success, achieved by, connection, flow, stock, quarter total, sprint lane, weekly widget metric) so the founder can read what every line means.
 
 ### Part 2: Data blocks (save these with your plan)
 
@@ -295,14 +305,17 @@ After the tables, emit four fenced JSON blocks, in this order: 3hag, 1hag, qhag,
     {"area": "Cash",          "owner": "[owner]", "target": "[target]"},
     {"area": "Widgets (X)",   "owner": "[widgets owner]", "widgets": [
       {"name": "[widget]", "owner": "[owner]", "target": "[number]"}
-    ]}
+    ]},
+    {"area": "Head count",    "owner": "[owner]", "target": "[whole-number count]"}
   ],
   "priorities": [
     {
       "priority": "[priority text]",
       "owner": "[owner]",
-      "measure": {"metric": "[metric]", "current": "[current]", "target": "[target]", "date": "[YYYY-MM-DD]"},
-      "connection": "[3HAG capability text verbatim]"
+      "done_by": "[YYYY-MM-DD]",
+      "measure": {"metric": "[metric]", "target": "[target]", "date": "[YYYY-MM-DD]"},
+      "connection_type": "[capability|differentiator|kffm_lever|why_now]",
+      "connection": "[agreed name or reason]"
     }
   ]
 }
@@ -326,7 +339,8 @@ After the tables, emit four fenced JSON blocks, in this order: 3hag, 1hag, qhag,
     {
       "priority": "[priority text]",
       "owner": "[owner]",
-      "measure": {"metric": "[metric]", "current": "[current]", "target": "[target]", "date": "[YYYY-MM-DD]"},
+      "done_by": "[YYYY-MM-DD]",
+      "measure": {"metric": "[metric]", "target": "[target]", "date": "[YYYY-MM-DD]"},
       "connection": "[1HAG priority text verbatim]"
     }
   ]
@@ -363,7 +377,7 @@ After the tables, emit four fenced JSON blocks, in this order: 3hag, 1hag, qhag,
 }
 ```
 
-Replace every placeholder with real values from the interview. Fill every field: every one of the 13 lane cells carries a non-empty deliverable, and there is no none marker and no blank or null cell anywhere in the blocks.
+Replace every required placeholder with a real value from the interview. Include optional fields when supplied and omit an unknown annual baseline. Each Sprint Lane must have 13 non-empty deliverables. Leave out blank, null and none markers.
 
 If more than one founder completed this exercise independently, each person's run produces its own tables and its own four data blocks. This prompt does not merge them or pick a canonical version; the founders reconcile as people, afterward, with their coach.
 
@@ -376,16 +390,17 @@ Historical generator: gen_cascade_prompt_blocks.py.
 Historical generated marker sha256=249e04dd54471be240814682d554afb7d94c87e26089bb31fb0e36c80d2f0b74.
 Byron approved the company-priority limit update on 03-Dec-2026.
 The historical generator was not run for this update.
+Byron approved the local 1HAG prompt revision on 04-Dec-2026. The contract remains maintained in this prompt.
 -->
 ## Payload contract: what to emit after the interview
 
 This payload is an additive sidecar. It is derived from the planning tables the interview already built and is appended after the method completes; it never defines, reframes, reorders, or prunes any part of the interview. After completing the interview, emit one fenced JSON block per horizon in this order: 3hag, 1hag, qhag, sprint. Each block is the machine-readable version of one of your four tables; save it with your plan.
 
-Emit a complete block for every horizon: fill every field with a real value from the interview, and do not leave any field blank.
+Emit a complete block for every horizon. Fill required fields with real values from the interview. Omit optional fields that were unavailable.
 
 ### Shared constants
 
-- Canonical fiscal areas (in order): ['Revenue', 'Profit margin', 'Cash', 'Widgets (X)']
+- Canonical target areas (in order): ['Revenue', 'Profit margin', 'Cash', 'Widgets (X)']. Only the 1HAG adds 'Head count' after 'Widgets (X)'.
 - Maximum annual or quarterly company priorities: 5 (ideally 3; fewer than 3 are allowed)
 - Sprint weeks: 13
 - QHAG months: 3
@@ -483,18 +498,20 @@ No other keys are allowed.
 
 - `horizon` (string, required). non-empty. Must equal '1hag'.
 - `period_end` (date, required). Real ISO YYYY-MM-DD calendar date. Renders as 'One year ending DD-Mmm-YYYY' header.
-- `targets` (list, required). Exactly the four canonical areas in order. Point-in-time values.. exactly 4 entries
+- `targets` (list, required). Four shared targets in order, followed by Head count, for five total.
   Each `targets` item:
     - `area` (string, required). non-empty
-    - `owner` (string, required). On the Widgets (X) row this is the widgets-function owner; each individual widget also carries its own owner.
-    - `target` (string, required). non-empty. Used by the Revenue, Profit margin, and Cash rows. The Widgets (X) row uses `widgets` instead.
-    - `widgets` (list, required). non-empty. For the Widgets (X) row only: each tracked widget with its own owner and point-in-time target. Distinct widgets carry distinct owners.
+    - `owner` (string, required). One named person. On the Widgets (X) row this is the widgets-function owner; each individual widget also carries its own owner.
+    - `target` (string, required). non-empty. Used by Revenue, Profit margin, Cash and Head count. Record head count as a whole-number count. Widgets (X) uses `widgets`.
+    - `widgets` (list, required). For Widgets (X) only. Include each tracked widget with its own owner and target. Use the separate Head count row when it represents the same tracked widget. Allow an empty list only when Head count accounts for the sole tracked widget.
 - `priorities` (list, required). Annual company priorities: ideally 3, up to 5. Fewer than 3 are allowed. A 6th is over-cap. 0 to 5 entries
   Each `priorities` item:
     - `priority` (string, required). non-empty
     - `owner` (string, required)
-    - `measure` (object, required). Structured measure of success with four required parts.
-    - `connection` (string, required). non-empty. Names the upstream 3HAG capability this priority advances, literally.
+    - `done_by` (date, required). Real ISO YYYY-MM-DD date for completing the work.
+    - `measure` (object, required). Includes `metric`, `target` and `date` (the achieved-by date in ISO YYYY-MM-DD). Include `current` when the team supplies a baseline.
+    - `connection_type` (enum, required). Use `capability` for 3HAG capability, `differentiator` for 3HAG differentiator, `kffm_lever` for KFFM lever, or `why_now` for Why now.
+    - `connection` (string, required). The exact wording of the capability or differentiator, the named lever and affected flow, or the specific agreed reason.
 
 #### Worked example: 1HAG shape
 
@@ -533,40 +550,50 @@ No other keys are allowed.
           "target": "$5,263"
         }
       ]
+    },
+    {
+      "area": "Head count",
+      "owner": "Marcus",
+      "target": "12"
     }
   ],
   "priorities": [
     {
       "priority": "Build a repeatable referral engine that generates 4 qualified introductions per month",
       "owner": "Elena",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Qualified referral introductions per month",
         "current": "1",
         "target": "4",
         "date": "2026-12-31"
       },
+      "connection_type": "capability",
       "connection": "Repeatable demand generation via referral and content channels"
     },
     {
       "priority": "Document and deploy the Revenue Engine playbook across all active client engagements",
       "owner": "Priya",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Client engagements running on the documented playbook",
-        "current": "0 of 22",
         "target": "22 of 22",
         "date": "2026-09-30"
       },
+      "connection_type": "capability",
       "connection": "Scalable client delivery through a documented Revenue Engine playbook"
     },
     {
       "priority": "Hire and onboard two senior delivery consultants",
       "owner": "Marcus",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Senior delivery consultants hired and completing first client engagement",
         "current": "0",
         "target": "2",
         "date": "2026-10-31"
       },
+      "connection_type": "capability",
       "connection": "A-player team retention through structured career progression"
     }
   ]
@@ -604,8 +631,13 @@ No other keys are allowed.
 - `priorities` (list, required). Quarterly company priorities: ideally 3, up to 5. Fewer than 3 are allowed. A 6th is over-cap. 0 to 5 entries
   Each `priorities` item:
     - `priority` (string, required). non-empty
-    - `owner` (string, required)
-    - `measure` (object, required)
+    - `owner` (string, required). One person. Reject a shared owner.
+    - `done_by` (date, required). Real ISO YYYY-MM-DD calendar date. This is when the work is due. It stays when Success is omitted.
+    - `measure` (object, optional). Omit the key when the team does not record Success. When present, the extension is required to be complete:
+      - `metric` (string, required). non-empty
+      - `target` (string, required). non-empty
+      - `date` (date, required). Real ISO YYYY-MM-DD achieved-by date. Separate from `done_by`. It may fall after the quarter.
+      - `current` (string, optional). Starting value. Omit the key when unknown.
     - `connection` (string, required). non-empty. Names the upstream 1HAG priority this quarterly priority advances, literally.
 
 #### Worked example: QHAG shape
@@ -681,6 +713,7 @@ No other keys are allowed.
     {
       "priority": "Launch the referral program and generate the first 4 qualified introductions",
       "owner": "Elena",
+      "done_by": "2026-09-30",
       "measure": {
         "metric": "Qualified referral introductions booked this quarter",
         "current": "0",
@@ -692,12 +725,7 @@ No other keys are allowed.
     {
       "priority": "Deploy the Revenue Engine playbook to the first 10 active client engagements",
       "owner": "Priya",
-      "measure": {
-        "metric": "Active client engagements running on the documented playbook",
-        "current": "0",
-        "target": "10",
-        "date": "2026-09-30"
-      },
+      "done_by": "2026-09-30",
       "connection": "Document and deploy the Revenue Engine playbook across all active client engagements"
     }
   ]
@@ -839,7 +867,7 @@ The QHAG blended margin example above uses whole-number percentage months [28, 3
 
 - Save the document as `planning-cascade-[company-slug]-[date].md` so you can find it again.
 - **Weekly:** review sprint lanes in your leadership meeting. Each cell is done or not done. Watch the measures of success on the same rhythm; when they are function critical numbers, they are already on the scoreboard.
-- **Quarterly:** close each ending priority on two questions, did the work get done and did its measure of success move, apply the lessons from any gap between the two to the next quarter's priorities, then rebuild the QHAG and sprint lanes, review the 1HAG, and confirm the 3HAG still holds.
+- **Quarterly:** close each ending priority by asking whether the work was done by its done-by date. When a success measure was recorded, also ask whether it moved. Apply the lesson to the next quarter's priorities, then rebuild the QHAG and sprint lanes, review the 1HAG, and confirm the 3HAG still holds.
 - **Annually:** rebuild the cascade from scratch. The 3HAG resets one year forward.
 - **When something goes red:** the owner posts a corrective action before the next leadership meeting.
 - **How to introduce it to the team:** start with sprint lanes for the current quarter, then walk up to the QHAG, 1HAG, and 3HAG over the next planning sessions.
