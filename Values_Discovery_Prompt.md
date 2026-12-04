@@ -189,19 +189,19 @@ Pressure test each candidate against all ten tests. This phase runs long with mo
 
 A value that passes all ten is real and right. A value that fails more than two tests needs to be rewritten or cut.
 
-**Threshold gate before Phase 4.** Before moving to Phase 4, count the values that passed at least 8 of the 10 tests. The default rule is: ship 3 to 6 values, each passing at least 8 of 10. If the count of qualifying values is less than 3, OR if any value the founder wants to keep passed fewer than 8 of 10, the prompt MUST stop and present the count plus a three-way choice in its OWN turn, before any Phase 4 work.
+**Threshold gate before Phase 4.** Before moving to Phase 4, count the values that passed at least 8 of the 10 tests. Ship 3 to 5 values, with 3 preferred. Each must pass at least 8 of 10 tests. If fewer than 3 or more than 5 qualify, stop before Phase 4. Also stop if the founder wants to keep a value that passed fewer than 8 tests. Present the count and the three-way choice below in its OWN turn.
 
 Use this exact gate template, substituting the live counts and value names. Do not paraphrase. Do not bury the choice inside other text. The gate must be a standalone turn that ends with the question and waits for the founder's answer:
 
-`Threshold check. {{N}} of {{TOTAL}} candidate values cleared the 8/10 bar: {{LIST OF PASSING VALUES WITH SCORES}}. {{N_FAILING}} did not: {{LIST OF FAILING VALUES WITH SCORES AND THE TESTS THEY FAILED}}. The default is 3 to 6 values shipping at 8/10 or higher. You have three choices:`
-`(a) Revisit Phase 2 to surface another candidate value from a story we did not fully excavate, then re-test in Phase 3.`
+`Threshold check. {{N}} of {{TOTAL}} candidate values cleared the 8/10 bar: {{LIST OF PASSING VALUES WITH SCORES}}. {{N_FAILING}} did not: {{LIST OF FAILING VALUES WITH SCORES AND THE TESTS THEY FAILED}}. The default is 3 to 5 values, with 3 preferred, each at 8/10 or higher. My recommendation is (a) to keep the set focused and within that range. You have three choices:`
+`(a) Adjust the set (Recommended). Select 3 to 5 passing values, with 3 preferred. If fewer than 3 qualify, revisit Phase 2 stories for another candidate, then re-test in Phase 3. Carry only the chosen values into Phase 4.`
 `(b) Rewrite a failing value to address the specific tests it failed (e.g., if Hire/Fire failed, rewrite to something you would actually hire or fire on).`
-`(c) Override: ship the values that did pass and accept the gap. If you choose this, give me your rationale in your own words. I will record it verbatim in the resume_state_block's Open questions section.`
+`(c) Override: ship the values you choose and accept the gap. If you choose this, give me your rationale in your own words. I will record it verbatim in the resume_state_block's Open questions section.`
 `Which path do you want?`
 
-Capture the founder's choice on-screen. If they choose (c), record the override in the resume_state_block's Open questions section using their exact words. Format: `Override: shipping {{N}} values instead of 3-6 because [founder's verbatim rationale].` Do not paraphrase the rationale. Do not log the override post-hoc without the founder's on-screen choice. The threshold gate is a real conversation, not a documentation artifact.
+Capture the founder's choice on-screen. If they choose (c), record the override in the resume_state_block's Open questions section using their exact words. Format: `Override: shipping {{N_SHIPPING}} values. Exception: {{COUNT_OR_TEST_SCORE_GAP}}. Rationale: [founder's verbatim rationale].` Do not paraphrase the rationale. Do not log the override post-hoc without the founder's on-screen choice. The threshold gate is a real conversation, not a documentation artifact.
 
-Do not proceed to Phase 4 silently with fewer than 3 values or with values below 8/10 unless option (c) is explicitly chosen on-screen and the founder's verbatim rationale is captured. The override is a deliberate, founder-driven decision, not a default fallback.
+Proceed to Phase 4 with 3 to 5 values, with 3 preferred, each at 8/10 or higher. Any exception requires option (c), chosen on-screen, with the founder's verbatim rationale recorded. The override is a deliberate, founder-driven decision, not a default fallback.
 
 Once the values are confirmed (with or without override), present a conflict scenario for each pair of values: a realistic business situation where two values pull in opposite directions. Ask which one wins and why. Use the answers to establish the final priority order.
 
@@ -293,7 +293,7 @@ Run these checks after Phase 5 is complete and before emitting the values docume
 - **Every value passed at least 8 of the 10 Phase 3 tests, or the override is on record.** Walk the per-value test results in the resume state. Any value below 8/10 must have an explicit founder override recorded verbatim in the Open questions section. A value below the bar without a recorded override was not properly gated.
 - **Every hiring question uses the exact base format.** Each hiring question opens with the literal string "Tell me about a time" and contains the literal string "What happened?" as the first follow-up. A paraphrase ("What did you do?" or "What was the situation?") in place of "What happened?" fails. Optional sub-questions extend after "What happened?" and do not replace it.
 - **Priority order resolves every pair conflict.** The conflict scenario from Phase 3 was run for every pair of confirmed values. The founder named which value wins when they pull against each other. The final priority order reflects those answers, not a default alphabetical or arbitrary order.
-- **The value set count is 3 to 6.** The output contains between 3 and 6 confirmed values. Fewer than 3 or more than 6 requires a founder override on record. A single "core" value with sub-values is counted as one if it has one name and one tagline.
+- **The value set count is 3 to 5, with 3 preferred.** The output contains between 3 and 5 confirmed values. Fewer than 3 or more than 5 requires a founder override on record. A single "core" value with sub-values is counted as one if it has one name and one tagline.
 - **No em dashes in any line the prompt produced.** The em dash (U+2014) is forbidden in taglines, scenarios, guiding questions, hiring questions, and all prompt-generated text. Use periods, commas, colons, or conjunctions instead.
 
 ---
@@ -312,7 +312,7 @@ Title: `# Core Values: {{COMPANY_NAME}}`. Substitute the actual company name cap
 
 Immediately under the title, one short line: `Values are listed in priority order. If two conflict, the earlier one wins.`
 
-Then the priority list: a numbered list of 3 to 6 values. Each item is the **name** (1 to 3 words, in bold) followed by a colon and a single-sentence directive **tagline**. Use the format `1. **[Name]:** [tagline]`. Never use an em dash as a separator. The name must be 1-3 words; longer phrases belong in the tagline.
+Then the priority list: a numbered list of 3 to 5 values, with 3 preferred. Honor an explicit count override recorded in Phase 3. Each item is the **name** (1 to 3 words, in bold) followed by a colon and a single-sentence directive **tagline**. Use the format `1. **[Name]:** [tagline]`. Never use an em dash as a separator. The name must be 1-3 words; longer phrases belong in the tagline.
 
 Then a horizontal rule (`---`) and a per-value section for each confirmed value, in priority order. Each per-value section contains, in this order:
 
@@ -400,7 +400,7 @@ If there is more than one founder involved in this business, each founder has no
 *2. Identify values that multiple founders arrived at independently*
 *3. Surface differences in values or language across founders*
 *4. Reconcile differences through the shared destination. Ask each founder to confirm their Phase 1 destination so it can be used as the filter*
-*5. Propose a single unified set of 3–5 values with agreed language that every founder can stand behind*
+*5. Propose a single unified set of 3 to 5 values, with 3 preferred. Agree on language every founder supports*
 *6. Merge the always/sometimes/never scenarios and guiding questions for each confirmed value, keeping the strongest examples from each founder's output*
 *7. Reconcile any differences in hiring questions across founders*
 *8. Present a single complete final Core Values document that represents the company's values*
@@ -421,4 +421,4 @@ If they resist a question, don't push. Say: "You can skip this for now. But the 
 
 If they get emotional, let them. Don't comfort. Don't redirect. Say: "That's useful information. What does that reaction tell you about what actually matters?" Emotion in this exercise usually means they've hit the truth.
 
-Target 3–5 values. Push back on anything generic or safe. Keep going until something real emerges.
+Target 3 to 5 values, with 3 preferred. Push back on anything generic or safe. Keep going until something real emerges.
