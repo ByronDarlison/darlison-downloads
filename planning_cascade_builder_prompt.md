@@ -727,17 +727,6 @@ No other keys are allowed.
       "owner": "Priya",
       "done_by": "2026-09-30",
       "connection": "Document and deploy the Revenue Engine playbook across all active client engagements"
-    },
-    {
-      "priority": "Hold the weekly delivery review for all 13 weeks",
-      "owner": "Marcus",
-      "done_by": "2026-09-30",
-      "measure": {
-        "metric": "Weekly delivery reviews held",
-        "target": "13",
-        "date": "2026-09-30"
-      },
-      "connection": "Hire and onboard two senior delivery consultants"
     }
   ]
 }
@@ -862,47 +851,6 @@ No other keys are allowed.
       },
       {
         "deliverable": "Q3 playbook retrospective held; 10 clients live confirmed"
-      }
-    ],
-    [
-      {
-        "deliverable": "Weekly delivery review agenda signed off"
-      },
-      {
-        "deliverable": "Review roster and decision log created"
-      },
-      {
-        "deliverable": "Week 3 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 4 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 5 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 6 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 7 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 8 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 9 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 10 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 11 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "Week 12 delivery review held and decisions logged"
-      },
-      {
-        "deliverable": "13th weekly delivery review held and the quarter log closed"
       }
     ]
   ]
