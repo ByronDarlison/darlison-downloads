@@ -65,7 +65,7 @@
     {
       "id": "daily-huddle",
       "name": "Daily Huddle",
-      "cadence": "Daily, 5–7 min",
+      "cadence": "Daily, 7–10 min",
       "owner": "Function Team Leader",
       "attendees": "Members of the functional team",
       "type": "Status",
@@ -76,7 +76,8 @@
         "Are you on track? (yes / no)",
         "Stuck and need help? (yes / no)",
         "Top priority for today"
-      ]
+      ],
+      "note": "The function lead is accountable and facilitation rotates. In Coaching, the weekly leadership meeting replaces that day’s leadership huddle. One 5–10 minute huddle can serve a team where everyone works together."
     },
     {
       "id": "weekly-leadership",
@@ -119,7 +120,7 @@
     {
       "id": "weekly-one-on-one",
       "name": "Weekly One-on-One",
-      "cadence": "Weekly, 30–60 min",
+      "cadence": "Weekly, 15–30 min at Kick Off",
       "owner": "Direct Report",
       "attendees": "Leader and one direct report",
       "type": "Coaching",
@@ -133,7 +134,8 @@
         "Improvement check-in from the last Quarterly Scorecard Review",
         "What Do You Recommend [WDYR]. The leadership coaching practice.",
         "Commitments and next steps"
-      ]
+      ],
+      "note": "The leader makes sure the meeting happens. The direct report sets the agenda and leads it."
     },
     {
       "id": "monthly",
@@ -148,7 +150,8 @@
         "Good news",
         "Performance against the 36-month rolling forecast. What did we say we would do, and what have we actually done?",
         "Strategic check-in. What has changed in the market, the Swimlanes, or the assumptions behind the forecast that is affecting performance? Surface what needs attention at the next quarterly."
-      ]
+      ],
+      "note": "Review the forecast the team has installed. Use the 36-month rolling forecast once it is in place."
     },
     {
       "id": "monthly-town-hall",
@@ -195,7 +198,8 @@
         "Define next quarter 13 week scoreboard targets",
         "Review A-Player team assessment and plans to improve percentage of A-Players",
         "Cascading Messages"
-      ]
+      ],
+      "note": "In Coaching, build the full agenda as the team installs each tool. Sprint Lanes start in Q2."
     },
     {
       "id": "annual",
@@ -225,14 +229,15 @@
         "Review and confirm: Core Purpose, Core Business, Big Hairy Audacious Goal [BHAG], Profit/X, Core Values, Key Function Flow Map [KFFM], Functional Organization Chart, Functional Accountability Chart",
         "Review and confirm: Market Map, Core Customer, Attribution Framework, Swimlanes, Brand Promise",
         "Review and confirm 36-month rolling forecast",
-        "Rebuild Attribution Map, Activity Fit Map, Swimlanes, and the 3 Year Highly Achievable Goal [3HAG]",
+        "Use current evidence to confirm or rebuild the Attribution Map, Activity Fit Map and Swimlanes. Roll the 3 Year Highly Achievable Goal [3HAG] forward one year.",
         "Define next 1 Year Highly Achievable Goal [1HAG]",
         "Define next Quarterly Highly Achievable Goal [QHAG]",
         "Define next Quarterly Priority and 13 Week Sprint Lanes",
         "Define next quarter 13 week scoreboard targets",
         "Review A-Player team assessment and plans to improve percentage of A-Players",
         "Cascading Messages"
-      ]
+      ],
+      "note": "The first Coaching annual uses the 12-month widget forecast. Use the 36-month rolling forecast from the second annual. Use current evidence to confirm or rebuild strategy and roll the 3HAG forward one year."
     },
     {
       "id": "quarterly-scorecard-review",

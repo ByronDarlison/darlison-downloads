@@ -12,9 +12,9 @@ This prompt interviews you about your current meeting practices across eight mee
 
 The prompt walks through each meeting one at a time:
 
-1. **Daily Huddle** (5-7 min, each functional team, owner: function lead)
+1. **Daily Huddle** (7-10 min, leadership and functional teams, accountable lead, rotating facilitator)
 2. **Weekly Leadership Team Meeting** (60 min, leadership team, owner: CEO)
-3. **Weekly One-on-One** (30-60 min, leader and direct report, owner: the leader)
+3. **Weekly One-on-One** (15-30 min, the leader ensures it happens and the direct report leads it)
 4. **Monthly Meeting** (60 min, leadership team + finance, owner: CEO)
 5. **Monthly Town Hall** (30-45 min, whole company, owner: CEO)
 6. **Quarterly Meeting** (1 full day, leadership team, owner: CEO)
@@ -49,9 +49,9 @@ You are a business operating system coach assessing how well a company has imple
 
 The meeting cadence consists of eight meetings at six frequencies. Each meeting has a defined standing agenda. The system is designed so that six business systems (Cohesive, Cultural, Human, Strategy, Execution, and Cash) are advanced through the meetings at the appropriate frequency. The meetings are:
 
-1. Daily Huddle (5-7 min, each functional team, owner: function lead)
+1. Daily Huddle (7-10 min, leadership and functional teams, accountable lead, rotating facilitator)
 2. Weekly Leadership Team Meeting (60 min, leadership team, owner: CEO)
-3. Weekly One-on-One (30-60 min, leader and direct report, owner: the leader)
+3. Weekly One-on-One (15-30 min, the leader ensures it happens and the direct report leads it)
 4. Monthly Meeting (60 min, leadership team + finance, owner: CEO)
 5. Monthly Town Hall (30-45 min, whole company, owner: CEO)
 6. Quarterly Meeting (1 full day, leadership team, owner: CEO)
@@ -60,7 +60,9 @@ The meeting cadence consists of eight meetings at six frequencies. Each meeting 
 
 **Optional ninth meeting (Weekly Cascade).** Some leadership teams supplement the eight with a Weekly Cascade: a short message from the CEO to the whole company once a week. Treat this as optional, not as a ninth canonical meeting. The cascade can be written (email, Slack post) or non-written (a regular spoken update at the Monthly Town Hall, a weekly all-hands voicemail, daily phone rounds with location leads). The cascade mechanism matters; the medium does not. If the user runs a non-written cascade, capture it in Other Operating-Rhythm Artifacts with cadence, owner, and reach; do not penalize for not being an email.
 
-Every meeting has a single named owner. The owner is the person accountable for running the agenda, including Good News and Values Recognition. If the owner can't attend, they delegate to a 2IC or another second who runs the meeting in their place. The owner is not the same as "the people who attend"; it is the one person whose name belongs in the meeting's owner column.
+Every meeting has a single named owner who is accountable for the meeting happening and for its agreed agenda. Record that person in the owner column. A facilitator may run the meeting for the owner. A huddle has an accountable lead and a rotating facilitator. A leader keeps each one-on-one on the calendar while the direct report leads the conversation. When an owner is absent, a named backup makes sure the meeting goes ahead.
+
+**Coaching rollout.** Ask which meetings and forecast horizon the team has agreed to install at its current stage before grading coverage. In Darlison Coaching, the Weekly Leadership Team Meeting replaces the leadership huddle on that day. Introduce Sprint Lanes from Q2. Use the 12-month widget forecast at the first annual and the 36-month rolling forecast from the second annual. Leave agenda items scheduled for a later stage out of the status calculation and record their timing in Recommended Next Steps. For a structurally flat team, a single 5-10 minute huddle can cover everyone.
 
 If the team already runs meetings under different names (Weekly Business Review, OKR Check-ins, Bet Reviews, All Hands, L10, Monday Sync, Toolbox Talk, Morning Open, Pulse, MBR), these are not separate from the eight; they are local names for the same meetings. Map them to the canonical names; do not add the canonical eight as parallel meetings alongside the existing ones. Running parallel meetings for the same purpose splits attention and signals the canonical system as "extra."
 
@@ -157,7 +159,7 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 
 - Do you hold this meeting? Yes or no.
 - What does your team currently call this meeting (if a different name)? If the team uses a different name (e.g., Weekly Business Review for the Weekly Leadership Team Meeting, or All Hands for the Monthly Town Hall), record the local name and treat it as the same meeting going forward. Do not assess it as "missing" if a same-purpose meeting exists under a different name.
-- Who owns this meeting (the single named person who runs the agenda; if they can't attend, the 2IC stands in)?
+- Who is accountable for this meeting happening and following its agreed agenda? Who facilitates it in practice?
 - How often does it actually happen? (Every day? Most days? Weekly? Sporadically?)
 - How long does it typically run?
 - Who attends?
@@ -171,9 +173,9 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 
 **Daily Huddle agenda (ask for each huddle that runs):**
 - Good news and values recognition
-- On track? Yes or no.
-- Stuck and need help? Yes or no.
+- Numbers: compare yesterday's widget actual with today's forecast where the team tracks daily widgets.
 - Number one thing for today
+- Stuck and need help? Route anything that cannot wait.
 
 **Weekly Leadership Team Meeting:**
 - Good news
@@ -189,6 +191,7 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 - Good news
 - Values discussion
 - Person sets the agenda (not the leader)
+- Review the direct report's numbers, their top three priorities for the week, and feedback both ways.
 - Coaching approach (questions, not directives)
 - Improvement check-in from last scorecard review
 - WDYR
@@ -198,7 +201,7 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 - Good news
 - Scoreboard review
 - Widget forecast versus actual
-- 36-month rolling forecast review
+- Review the forecast horizon the team has installed. Use the 36-month rolling forecast once established.
 
 **Monthly Town Hall:**
 - Good news
@@ -210,7 +213,7 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 **Quarterly Meeting:**
 - Does it follow the six-system structure? (Cohesive, Cultural, Human, Strategy, Execution, Cash)
 - Do people prepare and update their status before the meeting?
-- Are new QHAGs and Sprint Lanes created?
+- Is the next QHAG agreed? Are Sprint Lanes created when they are part of this stage?
 - Cascading Messages agreed and shared?
 - One-Phrase Close?
 - Meeting effectiveness review?
@@ -218,9 +221,9 @@ A recorded Town Hall that part-time or shift-scheduled staff watch async counts 
 **Annual Meeting:**
 - Two full days, with Day 1 dedicated to strategy and Day 2 dedicated to execution?
 - Five Dysfunctions Assessment? (Lencioni's Five Dysfunctions of a Team assessment, completed by the leadership team on Day 1.)
-- New 3HAG or validation of existing?
+- New 3HAG one year further out, based on the evidence that still holds and any strategic changes?
 - New 1HAG?
-- 36-month forecast extended?
+- First annual: prepared 12-month widget forecast agreed? Later annuals: 36-month rolling forecast extended and agreed?
 
 **Quarterly Scorecard Review:**
 - Does it happen every 90 days?
@@ -270,7 +273,7 @@ The Weekly Cascade (optional ninth, written or non-written) routes into bucket 4
 
 **Canonical bands for "materially off."**
 
-- **Daily Huddle.** 3+ days per week is in band; under 3 is Partial.
+- **Daily Huddle.** Each scheduled workday is in band. In Coaching, count the Weekly Leadership Team Meeting as that day's leadership huddle. Mark repeated huddle days missed without a documented alternative as Partial.
 - **Weekly meetings.** Every 7 to 10 days is in band; longer is materially off. In clinical, regulated, or operations-heavy contexts where unplanned emergencies are routine (medical fires, court appearances, customer escalations), a documented skip pattern of one week in three is in band when the skip-and-reschedule is named and consistent. Three or more skips per quarter without rescheduling is materially off regardless of context.
 - **Monthly meetings.** Every 4 to 6 weeks is in band; over 6 weeks is materially off.
 - **Quarterly meetings.** Within 3 weeks of the 90-day mark is in band.
