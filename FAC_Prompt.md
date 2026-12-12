@@ -37,15 +37,7 @@ After the glossary, the prompt does a reconciliation pass to surface any diverge
 
 Finally, the prompt emits the table, the glossary, a session summary, a brief next-steps paragraph, and a single terminator line. No closing chatter after that.
 
-**Outputs**
-
-| id | type | required | multi |
-|---|---|---|---|
-| `fac_table` | inline HTML (table content only, no wrapper) | yes | no |
-| `fac_glossary` | inline HTML (glossary content only, no wrapper) | yes | no |
-| `resume_state_block` | fenced markdown | yes | no |
-| `next_steps_paragraph` | inline text | yes | no |
-| `session_terminator` | inline text | yes | no |
+**Outputs.** In plain terms: you end with your Functional Accountability Chart table and its glossary, a session summary you can bring back to resume, and a short next-steps paragraph.
 
 **Before you start.** Finish the Key Function Flow Map (KFFM) Level 1 first. The FAC needs the key functions, supporting functions, owners, colors, widgets, and per-function critical numbers as input. If you do not have a finished KFFM, run the KFFM prompt first. Strongly recommended: build Level 2 KFFMs for each Level 1 key function. Each Level 2 KFFM gives the FAC the sub-functions to enrich at deeper tiers. If you skip Level 2 KFFMs, the FAC works only on Level 1 functions and you will need to run the FAC again for each Level 2 KFFM you produce later. Finish the Functional Organization Chart (FOC) before running the FAC. The FOC is the canonical list of every function the FAC must cover; without it, the FAC cannot reconcile that every box has a row.
 
@@ -63,6 +55,16 @@ Finally, the prompt emits the table, the glossary, a session summary, a brief ne
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
 **Intellectual attribution.** The Functional Accountability Chart is part of Shannon Susko's Metronomics framework. The mission column, the leading-and-lagging indicator pattern, the green/red threshold convention with implicit yellow, and the alignment of the FAC to the underlying KFFM all come from Susko's published work. What follows is my interpretation and application of these ideas. All credit for the underlying framework goes to Shannon Susko. Any mistakes or distortions are mine.
+
+The table below is for our test harness, not for you.
+
+| id | type | required | multi |
+|---|---|---|---|
+| `fac_table` | inline HTML (table content only, no wrapper) | yes | no |
+| `fac_glossary` | inline HTML (glossary content only, no wrapper) | yes | no |
+| `resume_state_block` | fenced markdown | yes | no |
+| `next_steps_paragraph` | inline text | yes | no |
+| `session_terminator` | inline text | yes | no |
 
 ---
 

@@ -22,14 +22,7 @@ The prompt moves through 5 phases:
 
 Then 4 tests (destination, attraction, cost, alignment), a complete markdown document, and a multi-founder synthesis section.
 
-**Outputs**
-
-| id | type | required | multi |
-|---|---|---|---|
-| `values_document` | inline markdown | yes | no |
-| `resume_state_block` | fenced markdown | yes | no |
-| `next_steps_paragraph` | inline text | yes | no |
-| `session_terminator` | inline text | yes | no |
+**Outputs.** In plain terms: you end with your core values document, a session summary you can bring back to resume, and a short next-steps paragraph.
 
 **How to use it**
 
@@ -46,6 +39,15 @@ Then 4 tests (destination, attraction, cost, alignment), a complete markdown doc
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
 **Intellectual attribution.** Core values as an operating discipline originate with Jim Collins and Jerry Porras in *Built to Last*. Patrick Lencioni's *The Advantage* provides the framework for making values behaviorally specific and testable. Shannon Susko integrates values into the Metronomics operating system as part of the Cultural System. What follows is my interpretation and application of these frameworks. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
+
+The table below is for our test harness, not for you.
+
+| id | type | required | multi |
+|---|---|---|---|
+| `values_document` | inline markdown | yes | no |
+| `resume_state_block` | fenced markdown | yes | no |
+| `next_steps_paragraph` | inline text | yes | no |
+| `session_terminator` | inline text | yes | no |
 
 ---
 

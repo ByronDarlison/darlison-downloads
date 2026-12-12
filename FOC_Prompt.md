@@ -32,14 +32,7 @@ Then the prompt walks you through five phases:
 
 After the last audit pass, the prompt emits the SVG, a resume-state block, and a brief next-steps paragraph, then closes with a single terminator line. No closing chatter after that.
 
-**Outputs**
-
-| id | type | required | multi |
-|---|---|---|---|
-| `foc_svg` | svg | yes | no |
-| `resume_state_block` | fenced markdown | yes | no |
-| `next_steps_paragraph` | inline text | yes | no |
-| `session_terminator` | inline text | yes | no |
+**Outputs.** In plain terms: you end with your Functional Organization Chart as an image file, a session summary you can bring back to resume, and a short next-steps paragraph.
 
 **Before you start.** Finish the KFFM Level 1 first. The FOC needs the key functions, supporting functions, owners, and colors as input. If you do not have a finished KFFM, run the KFFM prompt first. Strongly recommended: build Level 2 KFFMs for each Level 1 key function before running the FOC. Each Level 2 KFFM names the sub-functions inside one Level 1 function, which the FOC reads directly to build deeper-tier organizational layers (tier 3 of the FOC). If you skip Level 2 KFFMs, the FOC will fall back to asking you in-conversation to recall sub-functions from memory, which is less complete and harder to validate. Optional: finish the FAC. The FOC works without the FAC, but if you have it the prompt can use the FAC's role labels and second-seat data to suggest tier-2 groupings.
 
@@ -57,6 +50,15 @@ After the last audit pass, the prompt emits the SVG, a resume-state block, and a
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
 **Intellectual attribution.** The Functional Organization Chart was created by Shannon Susko and is part of her Metronomics framework. The function-not-title organization principle, the duplicate-name visualization, and the supporting-vs-key distinction all come from Susko's published work. What follows is my interpretation and application of these ideas. All credit for the underlying framework goes to Shannon Susko. Any mistakes or distortions are mine.
+
+The table below is for our test harness, not for you.
+
+| id | type | required | multi |
+|---|---|---|---|
+| `foc_svg` | svg | yes | no |
+| `resume_state_block` | fenced markdown | yes | no |
+| `next_steps_paragraph` | inline text | yes | no |
+| `session_terminator` | inline text | yes | no |
 
 ---
 

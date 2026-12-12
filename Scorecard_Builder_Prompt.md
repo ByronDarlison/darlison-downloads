@@ -6,7 +6,7 @@
 <!-- companion_article: https://www.darlison.com/scorecards/ -->
 <!-- design_principles: ~/.claude/projects/-Users-byron-Downloads/memory/feedback_scorecard_design_principles.md -->
 
-From Byron Darlison – www.darlison.com
+From Byron Darlison - www.darlison.com
 
 **This prompt is a work in progress.** I am actively refining it based on feedback from founders and coaches who use it. If you run into problems, find something that could be better, or improve upon any part of this, please email me at byron@darlison.com. Every piece of feedback makes this tool more useful for the next person.
 
