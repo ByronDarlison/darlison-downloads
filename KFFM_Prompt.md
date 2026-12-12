@@ -29,15 +29,7 @@ After producing each SVG, the prompt asks whether you want to decompose any func
 
 At session end (when you stop decomposing), the prompt emits a resume-state block and a brief next-steps paragraph, then closes with a single terminator line; no closing chatter after that.
 
-**Outputs**
-
-| id | type | required | multi |
-|---|---|---|---|
-| `kffm_l1_svg` | svg | conditional on Path A | no |
-| `kffm_deeper_level_svg` | svg | conditional on Path B or chained decomposition | yes (one per level) |
-| `resume_state_block` | fenced markdown | yes | yes (one per level) |
-| `next_steps_paragraph` | inline text | yes | yes (one per level) |
-| `session_terminator` | inline text | yes | no |
+**Outputs.** In plain terms: you end with a Key Function Flow Map image file for each level you build, a session summary you can bring back to resume, and a short next-steps paragraph.
 
 **How to use it**
 
@@ -53,6 +45,16 @@ At session end (when you stop decomposing), the prompt emits a resume-state bloc
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
 **Intellectual attribution.** The Key Function Flow Map was created by Shannon Susko and originally called the Key Process Flow Map in 3HAG WAY. Profit/X, lead-to-cash, and the supporting/key distinction below a dashed line are from Susko's Metronomics. Communication theory as applied to leadership team size draws on work by multiple authors including Verne Harnish. What follows is my interpretation and application of these frameworks. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
+
+The table below is for our test harness, not for you.
+
+| id | type | required | multi |
+|---|---|---|---|
+| `kffm_l1_svg` | svg | conditional on Path A | no |
+| `kffm_deeper_level_svg` | svg | conditional on Path B or chained decomposition | yes (one per level) |
+| `resume_state_block` | fenced markdown | yes | yes (one per level) |
+| `next_steps_paragraph` | inline text | yes | yes (one per level) |
+| `session_terminator` | inline text | yes | no |
 
 ---
 
