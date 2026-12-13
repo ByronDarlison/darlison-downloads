@@ -25,10 +25,9 @@ Choose the result you need:
 
 | What you want to build | Files |
 |---|---|
-| Key Function Flow Map | [`KFFM_Builder_Prompt.md`](KFFM_Builder_Prompt.md), [`KFFM_Prompt.md`](KFFM_Prompt.md) |
-| Functional Organization Chart | [`FOC_Prompt.md`](FOC_Prompt.md) |
-| Functional Accountability Chart | [`FAC_Prompt.md`](FAC_Prompt.md), [`Functional_Accountability_Chart_Template.docx`](Functional_Accountability_Chart_Template.docx) |
-| Reconciliation check across the three company maps | [`KFFM_Reconciliation_Checker.md`](KFFM_Reconciliation_Checker.md) |
+| Function Chart | [`FAC_Prompt.md`](FAC_Prompt.md) |
+| Team View | [`FOC_Prompt.md`](FOC_Prompt.md) |
+| Key Function Flow Map | [`KFFM_Prompt.md`](KFFM_Prompt.md) |
 | Function scorecard | [`Scorecard_Builder_Prompt.md`](Scorecard_Builder_Prompt.md) |
 | Scorecard review | [`Scorecard_Review_Prompt.md`](Scorecard_Review_Prompt.md) |
 | Competency library | [`Competencies_Builder_Prompt.md`](Competencies_Builder_Prompt.md), [`competencies-library.csv`](competencies-library.csv) |
