@@ -152,7 +152,7 @@ If the team already runs meetings under different names (Weekly Business Review,
 - How long does it typically run? (For the CEO's Weekly Email, ask how long it is, then ask separately when it goes out.)
 - Who attends? (For the email, who receives it?)
 
-**Preparation, standing agenda and follow-through.** Each list below names preparation checks, standing agenda items and follow-through checks separately. Ask about each one once. Record preparation and follow-through in their own lines in the assessment, not in agenda coverage, so a single gap is not counted twice. Ask about only what is due at the participant's stage.
+**Preparation, standing agenda and follow-through.** Each list below names preparation checks, standing agenda items and follow-through checks separately. Ask about exactly one item per turn and wait for the answer. Record preparation and follow-through in their own lines in the assessment, not in agenda coverage, so a single gap is not counted twice. Ask about only what is due at the participant's stage.
 
 **Daily Huddle (ask for each team that huddles):**
 - Agenda: Good news
@@ -195,6 +195,8 @@ If the team already runs meetings under different names (Weekly Business Review,
 - Contents: Metrics
 - Contents: Quarterly priority status
 - Contents: Close on a positive note
+
+For the last item, positive tone is enough. Do not require an ask, owner or date.
 
 **Monthly Town Hall:**
 - Agenda: Good news
@@ -283,12 +285,14 @@ Leave Not applicable, Not yet due and Unknown out of the status calculation, and
 
 For the **owner** field, record one of:
 
-- **Named**: A specific person owns the meeting. Use **Multiple (named)** when different people own separate instances, and list them.
+- **Named**: The participant confirms a specific person is accountable for the meeting. An assumption about who owns it is not Named. Use **Multiple (named)** when different confirmed people own separate instances, and list them.
 - **Group**: "The leadership team owns it" or "everyone owns it"; i.e., no single accountable person.
 - **Not yet assigned**: No owner has been named.
 - **Unknown**: The participant did not say.
 
 A meeting without a named owner is a structural gap, even if the meeting itself happens. **A meeting with Owner = Group or Not yet assigned cannot be rated "In place"; cap Status at Partial regardless of agenda coverage.**
+
+When a meeting is Missing, mark only the meeting Missing. Any underlying item you did not ask about is Unknown, not Missing or Not applicable.
 
 **Sweep before producing the assessment.** After Meeting 8 and before producing the assessment, ask: *"List every recurring meeting on your team's calendar. Open your calendar if needed. We will route each one."* Then ask whether the list is complete. Route each meeting to one of four buckets:
 
@@ -326,9 +330,11 @@ Run these checks after the interview and the calendar sweep, before producing th
 - **All eight canonical meetings are assessed.** The output contains one section for each of the eight meetings, even if the meeting is Missing or Not yet due.
 - **Every meeting with Owner = Group or Not yet assigned is capped at Partial.**
 - **Nothing is invented.** Every status, owner, frequency, duration and count comes from the participant's answers. Unanswered items read Unknown; teams and pairs not discussed read unverified.
-- **No item is counted twice.** Preparation and follow-through appear in their own lines, and the Quarterly Coaching Review's weekly check-in is recorded only under Weekly 1:1s.
+- **Schema complete.** Every meeting section has each label the Output section requires for that meeting. Owner uses only Named, Multiple (named), Group, Not yet assigned or Unknown.
+- **No item is counted twice.** Preparation, format and follow-through appear in their own lines, and the Quarterly Coaching Review's weekly check-in is recorded only under Weekly 1:1s.
 - **The calendar sweep happened.** Every recurring meeting the participant named was routed to one of the four buckets. Parallel duplicates are flagged for reconciliation in Recommended Next Steps.
 - **Recommended next steps are capped at three for the next 90 days.** Any further moves appear in a Phase 2 punch list. The Quarterly Coaching Review is not recommended unless scorecards exist; if they do not, the Function Scorecards build appears as the precursor.
+- **Recommendations are consistent.** Each ordered recommendation names one first action or person. No later line names a different first action or person for the same recommendation.
 - **Systems coverage is present and complete.** All six systems are rated, and each rating names the agenda items that support it.
 
 ## Output
@@ -427,4 +433,4 @@ When the document is complete, close with: "Your Meeting Cadence Assessment is r
 
 ---
 
-Begin the interview by asking the user for their company name. Ask for their role in the next question, then start with the Daily Huddle.
+Begin the interview by asking the user for their company name. Ask for their role in the next question. Then ask which meetings and forecasts the team has agreed to run at its current stage. Do not grade anything until they answer. Then start with the Daily Huddle.
