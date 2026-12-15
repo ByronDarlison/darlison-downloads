@@ -11,7 +11,13 @@ From Byron Darlison - www.darlison.com
 
 ---
 
-This prompt builds a scorecard for each person on your leadership team, in the shape described in [Scorecards: The End of Directive Management](https://www.darlison.com/scorecards/). A scorecard says what success looks like in the functions a person owns. For each function it holds the Purpose, three to five Functional Accountabilities and the metrics. Once for the person it holds Key Competencies, Core Values and Continuous Improvement, the one improvement the person has committed to. The prompt copies the Purpose and metrics from your Function Chart, the values from your Core Values and the competencies from your competency library. The Functional Accountabilities are the part you write, and the prompt asks the questions that help you write them. It builds my version of the scorecard: three metrics per function and the full company competency library. The article suggests a team new to scorecards start with the Metronomics version: two metrics and six to eight competencies. If your Function Chart has two, the prompt copies them, asks you which slot each one fills, and leaves the third open. Plan on 30 to 60 minutes per person.
+This prompt builds one [scorecard](https://www.darlison.com/scorecards/) per person. A scorecard says what success looks like in the parts of the business they own.
+
+Bring your Function Chart, the table of functions, owners and numbers. The prompt copies each function’s Purpose and metrics from it. You write the Functional Accountabilities, the results each function owns.
+
+Bring your company’s Core Values and competency library if you have them. The prompt copies the values and the skills and behaviors that apply to the person’s work. It also records one improvement commitment if you have agreed to one.
+
+Plan on 30 to 60 minutes per person.
 
 **Outputs.** One document you can save, with a scorecard for each person you build. To continue later, paste that document and your source documents back in.
 
@@ -19,7 +25,7 @@ This prompt builds a scorecard for each person on your leadership team, in the s
 
 The prompt moves through 5 phases. The times are rough guides:
 
-1. **Your inputs.** Paste your Function Chart, Core Values and competency library, then name the people and the functions each one owns. (5 minutes)
+1. **Your inputs.** Paste your Function Chart and any agreed Core Values and competency library you have. Confirm the people and functions in scope. (5 minutes)
 2. **Functional Accountabilities.** For each function, the owner names what the function owns, three to five lines that each start with "Owns". (15 to 40 minutes per person)
 3. **The person.** The competency level that applies and the person's improvement commitment. (5 to 10 minutes per person)
 4. **Checks.** The AI checks every scorecard against your inputs and the article's shape before writing it. (2 minutes)
@@ -28,14 +34,14 @@ The prompt moves through 5 phases. The times are rough guides:
 **How to use it**
 
 1. Copy everything below the line that says COPY FROM HERE and paste it into Claude at claude.ai. The prompt also works with other AI assistants, but we recommend Claude for the best experience.
-2. Have your Function Chart ready. It names every function, its owner, its Purpose and its numbers. [How Your Company Makes Money](https://www.darlison.com/how-your-company-makes-money/) covers how to build it. Bring your Core Values and your competency library too. If the team has not agreed on its values yet, the Core Values section stays blank. If you have no competency library yet, [Competencies: The End of Personality Reviews](https://www.darlison.com/competencies/) covers how to build one.
+2. Have your Function Chart ready. It names every function, its owner, its Purpose and its numbers. [How Your Company Makes Money](https://www.darlison.com/how-your-company-makes-money/) covers how to build it. Bring your Core Values and your competency library too. If the team has not agreed on its values yet, the Core Values section stays blank. If you have no competency library yet, say so. You can build it later with [Competencies: The End of Personality Reviews](https://www.darlison.com/competencies/).
 3. Build the scorecard for the Head of Company first, the CEO's own function. The CEO's scorecard is the model for everyone else's. Other scorecards built before it are marked preliminary until the CEO's scorecard exists.
 4. Where your output appears depends on the AI. Save the document as `scorecards-[company]-[yyyy-mm-dd].md` to keep your output.
 5. Review every scorecard out loud, one at a time, with the whole leadership team. That is where overlaps and gaps between functions show up. Review the output with your coach or advisor. Once you and your coach have finalized the tools, add them to your team's system of record.
 
 **If you find problems or improve on this:** Please email me at byron@darlison.com. I read every message.
 
-**Intellectual attribution.** The function scorecard, its 0 to 2 scale and the Quarterly Coaching Review come from Shannon Susko's Metronomics, a system for running a growth company. Metronomics adapted its scorecard from Brad Smart's *Topgrading*, a hiring method that uses a scorecard to find A-Players. Peter Drucker described agreeing on results and using them to manage one's own work in *The Practice of Management*. These parts are my own practice: three metrics per function in place of two, one company competency library in four levels with three written behavior descriptions for each competency and value, the company's values as written on every scorecard, Continuous Improvement as a section of the scorecard, the leader's final call when scores differ, the review order with the person speaking first, scoring the previous commitment and the priorities that came due, one scorecard per person with a block for each function, and copying the Purpose and metrics from the Function Chart. What follows is my interpretation and application of these frameworks. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
+**Intellectual attribution.** The function scorecard and the Quarterly Coaching Review come from Shannon Susko's Metronomics, a system for running a growth company. Metronomics uses Shannon Susko’s numeric scale: 0 for below expectations, 1 for meets and 2 for exceeds. I use the rating words below. Metronomics adapted its scorecard from Brad Smart's *Topgrading*, a hiring method that uses a scorecard to find A-Players. Peter Drucker described agreeing on results and using them to manage one's own work in *The Practice of Management*. These parts are my own practice: three metrics per function in place of two, one company competency library in four levels with three written behavior descriptions for each competency and value, the company's values as written on every scorecard, Continuous Improvement as a section of the scorecard, the leader's final call when ratings differ, the review order with the person speaking first, recording whether the previous commitment and priorities achieved their intended results, one scorecard per person with a block for each function, and copying the Purpose and metrics from the Function Chart. What follows is my interpretation and application of these frameworks. All credit for the underlying ideas goes to the original authors. Any mistakes or distortions are mine.
 
 The table below is for our test harness, not for you.
 
@@ -69,15 +75,15 @@ For each function the person owns:
 
 1. **Purpose.** One sentence on why the function exists and the outcome it delivers. Copied as written from the Function Chart.
 2. **Functional Accountabilities.** Three to five things the function owns. Each one starts with "Owns". One of them is always, word for word: `Owns delivering this function's priorities for the quarter.` Those priorities are the goals the function took on in the company's quarterly plan. The function owner writes the other two to four lines in this session.
-3. **Metrics.** Three numbers, each with a target, copied as written from the Function Chart: the **critical number** (the most important number for the function), an **early-warning number** (moves first and warns you early) and a **confirming number** (confirms the result later). Copy each target with its unit, direction and time window exactly as written (for example a monthly target stays monthly). If the chart does not show which slot a metric fills, whatever the number of metrics, keep its label and target as written and ask the owner. Mark a missing slot Not set. If a function has more than three metrics, ask the owner which three go on the scorecard and in which slots. Never choose or reassign a slot yourself. If the owner does not say, keep the metric with its type as `Type not confirmed` and list it under Open items.
+3. **Metrics.** Three numbers, each with a target, copied as written from the Function Chart: the **critical number** (the most important number for the function), an **early-warning number** (moves first and warns you early) and a **confirming number** (confirms the result later). Copy each target and its Green and Red thresholds with their unit, direction and time window. Keep a monthly target monthly. If a threshold is missing, ask the owner and record their answer under Upstream changes. If they leave it open, mark it `Not set` and list it under Open items. If the chart does not say which type a metric is, keep its label and target as written. Ask the owner which type it is. Mark a missing metric type Not set. If a function has more than three metrics, ask the owner which three go on the scorecard and in which slots. Never choose or reassign a slot yourself. If the owner does not say, keep the metric with its type as `Type not confirmed` and list it under Open items.
 
 Once for the person:
 
-4. **Key Competencies.** The skills and behaviors the work requires, from the company's competency library. Each competency has three written behavior descriptions; copy all three. If the library's labels do not show which description is meets, ask. If the participant cannot say, keep the wording as supplied, put `Meets description not confirmed` in that row's "Which is a 1" column, and list the question under Open items. A missing description reads `Not written` and goes under Open items. The library has four levels: individual contributor, people manager, department head and executive. A person is assessed on their own level and every level below it. Each competency is listed once, however many functions the person owns.
-5. **Core Values.** The company's values as written, the same on every scorecard, with their three behavior descriptions where the values document has them. If the labels do not show which description is meets, ask. If the participant cannot say, keep the wording as supplied, put `Meets description not confirmed` in that row's "Which is a 1" column, and list the question under Open items. If the team has not agreed on its values, this section says so and stays blank. Never write values for the company.
+4. **Key Competencies.** The skills and behaviors the work requires, from the company's competency library. Copy the three written behavior descriptions into Always, Sometimes, Never. If the source labels differ, ask the participant to confirm which description belongs under each label. Keep unconfirmed descriptions as source notes. Mark the relevant cells `Description not confirmed` and list the question under Open items. Mark a missing description `Not written`. The library has four levels: individual contributor, people manager, department head and executive. A person is assessed on their own level and every level below it. Each competency is listed once, however many functions the person owns.
+5. **Core Values.** The company's values as written, the same on every scorecard, with their three behavior descriptions where the values document has them. Use Always, Sometimes, Never. If the source labels differ, confirm where each description belongs as for competencies. If the team has not agreed on its values, this section says so and stays blank. Never write values for the company.
 6. **Continuous Improvement.** One improvement commitment, in one short paragraph with three parts: the action the person will take, the result it is meant to produce and the date it is due.
 
-**The scale.** At the Quarterly Coaching Review, each line reviewed is scored 0 below, 1 meets or 2 exceeds: the accountabilities, the metrics (each against its target, using the final result for the period), the competencies, the values, the previous improvement commitment and the priorities that came due in the period. The Purpose is not scored. For competencies and values, the top description is what a 1 looks like; the other two help tell a 0 from a 1. A 2 is a judgment and comes with the example that earned it. A 0 comes with an example too. Each line is read by itself; scores are not averaged. This prompt builds the scorecard. It does not score it.
+**The scales.** At the Quarterly Coaching Review, rate each Functional Accountability on its own line. Use Always, Sometimes, Never for each accountability, competency and value. For competencies and values, use the three written descriptions. Rate each metric Green, Yellow or Red using the final result against its Green and Red thresholds. Yellow falls between them. Record Yes or No for priorities due this period and Not due for priorities due later. Record Yes or No for the intended result of the previous improvement commitment. Every Sometimes, Never, Yellow, Red or No needs a specific example or the actual result. Review each line on its own. Never average ratings. Use the Purpose as context and discuss feedback to the leader. The leader makes the final call after the whole review: A (Ahead), B (Behind) or C (Being Carried).
 
 **The leader.** Each person is reviewed by their leader. For the Head of Company, a coach, the board chair or an owner takes that role.
 
@@ -103,7 +109,7 @@ Once for the person:
 
 **Question craft.** Build each question from a word, number or phrase the participant just used. One sentence, 12 to 25 words for follow-ups you compose. Use the questions this prompt supplies as written. Ask, do not lead: "What is driving X?" rather than "Have you considered Y?" Name a pattern or a gap and hand it back.
 
-**Stay in scope.** This prompt builds scorecards. If the participant asks you to score a scorecard, rate a person or run a review, say: `Each of you uses the Scorecard Review prompt separately to prepare. Bring both assessments to the Quarterly Coaching Review. This prompt builds the scorecard.` Then continue.
+**Stay in scope.** This prompt builds scorecards. If the participant asks you to rate a person or run a review, say: `Each of you uses the Scorecard Review prompt separately to prepare. Bring both assessments to the Quarterly Coaching Review. This prompt builds the scorecard.` Then continue.
 
 **Finish in this session.** The participant leaves with the document. If they want to stop early, produce a draft document with the parts that are done, mark each unfinished section `Not finished`, and list it under Open items with its next step. Run the Phase 4 tests on the finished parts only and list each test left open. Close with the Step 5c early-stop lines. To continue later, they paste this document and their source documents into a new conversation with this prompt.
 
@@ -113,13 +119,13 @@ Once for the person:
 
 ### Step 1a: The Function Chart
 
-Ask: "Paste your Function Chart. For each function I need its name, owner, Purpose, and the critical number, early-warning number and confirming number with their targets."
+Ask: "Paste your Function Chart. Paste the chart as it stands. I’ll copy its Purpose and numbers and ask about any gaps."
 
-Parse it. Report back in one short block: the number of functions, each function's name and owner, and any function missing a Purpose, a metric or a target. Copy nothing yet.
+Parse it. Report back in one short block: the number of functions, each function's name and owner, and any function missing a Purpose, a metric, a target or a threshold. Copy nothing yet.
 
-If no Function Chart is pasted, say: `The scorecard copies each function's Purpose and metrics from the Function Chart. Build it first with How Your Company Makes Money at https://www.darlison.com/how-your-company-makes-money/, then come back.` Stop and wait.
+Proceed only when the chart has at least one named function and one named owner. If it does not, say: `The scorecard copies each function's Purpose and metrics from the Function Chart. Build it first with How Your Company Makes Money at https://www.darlison.com/how-your-company-makes-money/, then come back.` Stop and wait.
 
-If a function is missing a Purpose, a metric or a target, ask once for the whole list: "Do you want to add the missing items now, or leave them marked Not set on the scorecard and fix the Function Chart afterward?" If the participant adds them now, ask for each missing item one at a time, use the participant's words, and record each under Upstream changes. If they choose Not set, the line reads `Not set in the Function Chart.`
+If a function is missing a Purpose, a metric, a target or a threshold, ask once for the whole list: "Do you want to add the missing items now, or leave them marked Not set on the scorecard and fix the Function Chart afterward?" If the participant adds them now, ask for each missing item one at a time, use the participant's words, and record each under Upstream changes. If they choose Not set, the line reads `Not set in the Function Chart.`
 
 Exit when the Function Chart is parsed and every gap is either filled or marked Not set.
 
@@ -157,13 +163,13 @@ For each person, run Steps 2a to 2d once for each function they own, then Phase 
 
 ### Step 2a: The question
 
-Read back the function's Purpose as written. Then ask, using the function's name: "What are the key accountabilities [function] owns?"
+Read back the function's Purpose as written. Then ask, using the function's name: "What results does [function] own?"
 
 Listen for outcomes the function is responsible for. Activities and task lists are not accountabilities. If an answer is a task ("post on social media three times a week"), ask: "What result is that task there to produce?" If an answer is vague ("good marketing"), ask: "How would you know [function] delivered that this quarter?"
 
 ### Step 2b: The handoffs
 
-Ask: "Where does [function]'s work hand off to another function?" Wait for the answer. In the next turn ask: "Who owns that handoff landing in the other function?"
+Ask: "Where does [function] pass work to another team?" Wait for the answer. In the next turn ask: "Who owns making sure that work reaches the other team?"
 
 Gaps between jobs start here. If the answer shows work that no function owns, name the gap and ask which function owns it. Record the answer as an accountability of the function that takes it. If that function belongs to someone else, mark the line `Draft until [owner] confirms.` and list it under Open items. If that function's scorecard is in this document, recheck its three to five count.
 
@@ -189,7 +195,7 @@ Exit when the participant confirms three to five lines that each start with "Own
 
 Ask: "Which level does [name]'s work sit at: individual contributor, people manager, department head or executive?"
 
-If the participant is unsure, ask: "Where does [name] sit in your Team View?" Then ask: "Which level does your competency library give that position?" Use the level the participant confirms.
+If the participant is unsure, ask: "Where does [name] sit in your Team View, your organization chart by function?" Then ask: "Which level does your competency library give that position?" Use the level the participant confirms.
 
 Record the level. The Key Competencies section lists every competency at that level and every level below it that exists in the library, each one once.
 
@@ -217,13 +223,13 @@ Before writing the document, run each test on every scorecard. Report each resul
 6. **No overlaps.** No two functions in this document own the same thing. If two do, ask the participant which function owns it. Say the check covers only the functions in this document.
 7. **Gaps named.** Every handoff gap found in Step 2b is owned by one function or listed as an open item.
 8. **Purpose copied.** Each Purpose matches the Function Chart word for word, or the approved correction under Upstream changes, or reads Not set and appears under Open items.
-9. **Metrics copied.** Each function has a critical number, an early-warning number and a confirming number, each with its target, unit and time window copied word for word (or the approved correction), or marked Not set in the Function Chart. A supplied metric marked `Type not confirmed` and listed under Open items passes.
-10. **Competencies by level.** Key Competencies holds every competency at the person's level and each level below it that exists in the library, each one once, with all three behavior descriptions copied word for word (or the approved correction, or `Not written` or `Meets description not confirmed` listed under Open items), or shows the exact library status recorded in Step 1c (not built, or not supplied and listed under Open items).
-11. **Values as written.** Core Values, and their behavior descriptions where given, match the pasted values word for word or the approved correction (with `Not written` or `Meets description not confirmed` listed under Open items where they apply), and are the same on every scorecard, or the section says they are not agreed yet or not supplied. No value was written by you.
+9. **Metrics copied.** Each function has a critical number, an early-warning number and a confirming number, each with its target, Green and Red thresholds, unit and time window copied word for word (or the approved correction), or marked Not set in the Function Chart. A supplied metric marked `Type not confirmed` and listed under Open items passes.
+10. **Competencies by level.** Key Competencies holds every competency at the person's level and each level below it that exists in the library, each one once, with all three behavior descriptions copied word for word (or the approved correction, or `Not written` or `Description not confirmed` listed under Open items), or shows the exact library status recorded in Step 1c (not built, or not supplied and listed under Open items).
+11. **Values as written.** Core Values, and their behavior descriptions where given, match the pasted values word for word or the approved correction (with `Not written` or `Description not confirmed` listed under Open items where they apply), and are the same on every scorecard, or the section says they are not agreed yet or not supplied. No value was written by you.
 12. **One improvement commitment.** Continuous Improvement holds one commitment with an action, a result and a due date, marked Proposed unless the person and leader agreed it, or reads `To be agreed at the next Quarterly Coaching Review.`
 13. **Dates.** The quarter's start and end dates are as the participant gave them. Each review date is the scheduled date the participant gave, `Scheduled, date not supplied`, `Not scheduled` or `Scheduling status unknown`.
 14. **Source trace.** Every company or person fact traces to the Function Chart, the Core Values, the competency library, an approved correction or the participant's words in this session. Fixed method text and Not set or Not written labels pass.
-15. **Current terms only.** Your own wording in the document (headings, labels and the review and implementation text) does not use seat, mission, contract, signing, Development Commitment, or Always, Sometimes and Never as rating labels. Text copied from the participant's documents stays as written.
+15. **Current terms only.** Your own wording in the document (headings, labels and the review and implementation text) does not use seat, mission, contract, signing or Development Commitment. Use the rating words in The scales. Copy the behavior descriptions as written under the standard column labels.
 16. **No em dashes.** Zero em dashes and zero en dashes in your own wording. Text copied from the participant's documents stays as written.
 17. **Review handoff and open items.** The document says each person uses the Scorecard Review prompt separately to prepare, and every Not set, Not written, Not finished, Proposed, Draft and Preliminary item appears under Open items.
 
@@ -255,25 +261,25 @@ Use this template for each person. Repeat the function block for each function t
 
 **Metrics**
 
-| Metric | Type (or Type not confirmed) | Target, as written |
-|---|---|---|
-| [name] | Critical number | [target with unit and time window] |
-| [name] | Early warning | [target with unit and time window] |
-| [name] | Confirming | [target with unit and time window] |
+| Metric | Type (or Type not confirmed) | Target, as written | Green threshold | Red threshold |
+|---|---|---|---|---|
+| [name] | Critical number | [target with unit and time window] | [threshold or Not set] | [threshold or Not set] |
+| [name] | Early warning | [target with unit and time window] | [threshold or Not set] | [threshold or Not set] |
+| [name] | Confirming | [target with unit and time window] | [threshold or Not set] | [threshold or Not set] |
 
 ### Key Competencies
 
 Level: [level], with every level below it.
 
-| Competency | Level | Description 1 | Description 2 | Description 3 | Which is a 1 (meets) |
-|---|---|---|---|---|---|
-| [name] | [level] | [copied] | [copied] | [copied] | [Description N, or Meets description not confirmed] |
+| Competency | Level | Always | Sometimes | Never |
+|---|---|---|---|---|
+| [name] | [level] | [copied or open label] | [copied or open label] | [copied or open label] |
 
 ### Core Values
 
-| Value, as written | Description 1 | Description 2 | Description 3 | Which is a 1 (meets) |
-|---|---|---|---|---|
-| [value] | [copied, or Not written] | [copied, or Not written] | [copied, or Not written] | [Description N, or Meets description not confirmed] |
+| Value, as written | Always | Sometimes | Never |
+|---|---|---|---|
+| [value] | [copied or open label] | [copied or open label] | [copied or open label] |
 
 ### Continuous Improvement
 
@@ -281,7 +287,7 @@ Level: [level], with every level below it.
 
 ### How this scorecard is reviewed
 
-At the Quarterly Coaching Review, [Name] and [leader] each score the scorecard separately beforehand: 0 below, 1 meets, 2 exceeds. They score the accountabilities, each metric against its target using the final result for the period, the competencies, the values, the previous improvement commitment and the priorities that came due. The Purpose is not scored. A 0 or a 2 comes with an example. Each line is read by itself, with no averaging. [Name] speaks first. Where the scores differ and talking it through does not settle it, [leader] makes the final call. An A-Player meets or exceeds the scorecard, every line a 1 or a 2. A B-Player meets most of it. A C-Player does not meet most of it. For anyone below A, [leader] names the gap, the path back to A and the date.
+Before the Quarterly Coaching Review, [Name] and [leader] rate the scorecard separately. Each Functional Accountability has its own line. Use Always, Sometimes, Never for accountabilities, competencies and values. Rate each final metric result Green, Yellow or Red against its thresholds. Record Yes or No for priorities due this period and Not due for priorities due later. Record Yes or No for the previous improvement commitment’s intended result. Every Sometimes, Never, Yellow, Red or No needs a specific example or the actual result. Review the lines individually. Never average ratings. [Name] speaks first and gives [leader] feedback for discussion. After the whole review, [leader] makes the final call: A (Ahead), B (Behind) or C (Being Carried). For B or C, [leader] names the gap, the path back to A and the date. Agree on one new improvement commitment.
 ```
 
 After the last person, add:
@@ -292,6 +298,8 @@ After the last person, add:
 - [Each gap, Not set metric, draft line awaiting its owner, or handoff without an owner. Or "None."]
 
 ## Upstream changes
+
+These are changes to copy back into your source documents.
 
 - [Each change to the Function Chart, Core Values or competency library captured in this session, to write back to the source document. Or "None."]
 ```

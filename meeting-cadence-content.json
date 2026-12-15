@@ -12,7 +12,7 @@
         "Same time, same agenda each cycle.",
         "Start on time.",
         "When a meeting is missed, reschedule it rather than skip it.",
-        "At each Quarterly Planning, rate every running meeting 0, 1 or 2 and decide what to fix, merge or stop."
+        "At each quarterly check, ask for every running meeting: Is this meeting working: Yes or No? For each No, record a specific example or actual result and what changes."
       ]
     },
     {
@@ -45,7 +45,7 @@
       "why": "The Cohesive and Cultural systems get reinforced every time the team sits down together. Good News opens every meeting except the Quarterly Coaching Review, which opens with the two assessments.",
       "inPractice": [
         "Every meeting except the Quarterly Coaching Review opens with good news, and so does the CEO's Weekly Email.",
-        "Values in action runs through the Weekly Leadership Meeting, the CEO's Weekly Email and the Monthly Town Hall. The planning sessions review the Core Values, and the coaching review scores each person against them.",
+        "Values in action runs through the Weekly Leadership Meeting, the CEO's Weekly Email and the Monthly Town Hall. The planning sessions review the Core Values, and the coaching review rates each Core Value Always, Sometimes or Never. Every Sometimes or Never needs a specific example.",
         "These two rows are how culture lives in the rhythm, not in posters."
       ]
     },
@@ -192,7 +192,7 @@
         "Execution: previous Quarterly Highly Achievable Goal [QHAG], then the new QHAG",
         "Execution: Sprint Lanes",
         "Execution: Individual Quarterly Priorities",
-        "Execution: meeting rhythm. Rate every running meeting: 0 below expectations, 1 meets, 2 exceeds. Is it running? Is it working? What would you change?",
+        "Execution: meeting rhythm. Ask for every running meeting: Is this meeting working: Yes or No? For each No, record a specific example or actual result and what changes.",
         "Execution: 3 key messages for the next day's huddles",
         "Cash: 13-week widget forecast",
         "Cash: 36-month rolling widget forecast",
@@ -228,7 +228,7 @@
         "Day 2, execution: review the previous 1 Year Highly Achievable Goal [1HAG] and Quarterly Highly Achievable Goal [QHAG] and the Metronomics Checklist Survey",
         "Day 2: check next year's forecast against the new 3HAG, agree on it (at the first annual, the prepared 12-month widget forecast), then use it to set the annual targets",
         "Day 2: agree on the new 1HAG and QHAG, then build the Sprint Lanes and Individual Quarterly Priorities",
-        "Day 2: meeting rhythm. Rate every running meeting: 0 below expectations, 1 meets, 2 exceeds.",
+        "Day 2: meeting rhythm. Ask for every running meeting: Is this meeting working: Yes or No? For each No, record a specific example or actual result and what changes.",
         "Day 2: 13-week widget forecast",
         "Day 2: once the 36-month forecast is in place, roll it forward a year",
         "Day 2: 3 key messages and One-Phrase Close"
@@ -243,18 +243,18 @@
       "attendees": "Each leader and each of their direct reports, individually. For the CEO's review, a coach, the board chair or an owner takes the leader's role.",
       "type": "Coaching",
       "oneLine": "Coaching. Every 90 days, a leader and a direct report compare their separately prepared scorecard assessments, agree the result and agree on one improvement commitment.",
-      "purpose": "A two-way conversation, held every 90 days, between a leader and a direct report. Each scores the scorecard separately beforehand (accountabilities, metrics, competencies and values); in the meeting they compare the two assessments, agree the result and agree on one improvement commitment, with its intended result and due date.",
+      "purpose": "A two-way conversation, held every 90 days, between a leader and a direct report. Each prepares their ratings separately. They compare the two assessments in the meeting. They agree on one improvement commitment with its intended result and due date.",
       "prep": [
-        "Before the meeting, the person and their leader each score every item due for a score, separately, and bring their evidence: 0 below expectations, 1 meets, 2 exceeds.",
-        "Optional: where the person leads a team, hold a skip-level review one month before."
+        "Before the meeting, the person and their leader each prepare their ratings separately. For every Sometimes, Never, Yellow, Red or No, bring a specific example or the actual result.",
+        "Optional: gather skip-level input where the person leads a team and the company runs skip-level reviews."
       ],
       "agenda": [
         "Show both assessments side by side. The person being reviewed speaks first, with evidence.",
-        "Go through the accountabilities, metrics, competencies and values. Stop where the two assessments differ. Score each item separately; never average the scores.",
-        "Score the result of the previous improvement commitment, where there is one, and agree to close it or carry it forward. Then score the priorities that came due in the period, including at a first review.",
+        "Go through the accountabilities, metrics, competencies and values. Rate each Functional Accountability, competency and value Always, Sometimes or Never. Give each accountability its own line. Rate each final metric result Green, Yellow or Red against its thresholds. Yellow falls between Green and Red. Stop where the two assessments differ. Never average ratings.",
+        "Record Yes or No for the intended result of the previous improvement commitment, where there is one. Agree to close it or carry it forward. For priorities, including at a first review, use Yes, No or Not due. Use Not due when the result is due later.",
         "Optional: include skip-level findings, where the company runs skip-level reviews and the person leads a team.",
         "The person being reviewed gives the leader feedback: how well did the leader support them this period, and what can the leader do to support them in the next 90 days? It is discussed, not scored.",
-        "Agree on the assessment: A, B or C Player. An A has a 1 or 2 on every scored item; a B meets most of the scorecard; a C does not meet most of it. The leader makes the final call. For a B or C, the leader records the gap, the path back to A and the date.",
+        "After the whole review, the leader makes the final call: A (Ahead), B (Behind) or C (Being Carried). For a B or C, the leader records the gap, the path back to A and the date.",
         "Agree on one improvement commitment with its intended result and due date, and record the review."
       ],
       "note": "The improvement commitment is checked each week in the Weekly 1:1s."
