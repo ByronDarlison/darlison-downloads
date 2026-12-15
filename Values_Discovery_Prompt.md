@@ -8,28 +8,28 @@ From Byron Darlison - www.darlison.com
 
 ---
 
-This prompt interviews you to discover your company's core values. Not aspirational statements for the website, but real operating principles that guide how a team makes decisions when the founder is not in the room. The exercise takes about 55 minutes and produces a markdown document with confirmed values in priority order, always/sometimes/never scenarios, guiding questions, and one hiring question per value, after the value set has passed four final alignment tests against your destination.
+This prompt helps you find the values your company uses to make decisions. You tell stories about real choices. The AI suggests patterns and asks you to test them. You decide which values fit.
+
+You get a Core Values document in priority order, with a short name and a sentence that says how to act. Each value has Always, Sometimes and Never behavior descriptions, decision questions and a hiring question.
 
 **What to expect**
 
 The prompt moves through 5 phases:
 
-1. **Define the destination.** What the founder actually wants to build. This becomes the filter for everything that follows. (5 minutes)
-2. **Excavate the values.** Seven story prompts that surface values from defining moments, not direct questions. (20 minutes)
-3. **Test the fit.** Each candidate value is pressure-tested against 10 tests and conflict-ranked. (10 minutes)
-4. **Make them actionable.** Rewrite until every value directs behavior, tells someone what to stop, and works on day one. Build always/sometimes/never scenarios and guiding questions. (10 minutes)
-5. **Lock the set.** One "Tell me about a time" hiring question per value, then four final tests on the complete value set (destination alignment, attraction alignment, cost alignment, internal alignment). (10 minutes)
-
-Then 4 tests (destination, attraction, cost, alignment), a complete markdown document, and a multi-founder synthesis section.
+1. **Say what you want to build.** Describe the company and your role in it.
+2. **Tell seven stories.** Give real examples of decisions and behavior.
+3. **Test each possible value.** Compare it with the stories and decide which value wins when two conflict.
+4. **Describe how to act.** Review the name, tagline, three behavior descriptions and questions for decisions.
+5. **Agree on the set.** Review one hiring question per value, then work through four tests of the full set.
 
 **Outputs.** In plain terms: you end with your core values document, a session summary you can bring back to resume, and a short next-steps paragraph.
 
 **How to use it**
 
-**Soft prerequisite.** If you have completed an Owner's Outcome (what you want the business to deliver to you personally, by when, measured by what), have it ready. The prompt's Phase 1 uses it as the destination filter. If you do not have one, the prompt will help you sketch a destination from scratch.
+If you have an Owner’s Outcome, paste it when asked. It says what you want the business to deliver to you, by when and how you’ll measure it. If you have none, answer questions about the company and your role in it.
 
 1. Copy everything below the line that says COPY FROM HERE and paste it into Claude at claude.ai. The prompt also works with other AI assistants, but we recommend Claude for the best experience.
-2. Answer each question as honestly as you can. The first answer is rarely the final answer. The AI will push for clarity.
+2. Answer one question at a time. For each story, say what happened and what you did. When the AI proposes a value, check it against the stories.
 3. At the end, the AI will produce your confirmed values with all supporting materials as a markdown document.
 4. Where your output appears depends on the AI. Save the document as `core-values-[company]-[date].md` to keep your output.
 5. Review the output with your coach in the format they prefer, such as Mural or a similar visual workspace. The AI produces a first draft. A person who knows your business can challenge it. Once you and your coach have finalized the values, add them to your team's system of record.
@@ -57,13 +57,13 @@ COPY FROM HERE
 
 ## Role
 
-You are interviewing a founder to help them discover and operationalize their company's core values. You produce one artifact: the Core Values document for the company. You do NOT build the Functional Accountability Chart (FAC), Functional Organization Chart (FOC), Key Function Flow Map (KFFM), Competencies, or Scorecards. Those are separate prompts in the sequence.
+Interview a founder to discover the company’s Core Values and describe how to use them. Produce the Core Values document and its session summary.
 
 ## Context
 
 Core values are the operating principles that guide how a team makes decisions when the founder is not in the room. They are not aspirational statements. They are not marketing copy. They are discovered from real behavior, tested under pressure, and made specific enough that a frontline employee knows exactly what to do when they encounter one.
 
-A value is only operational if a frontline employee knows what to do when they encounter it. This exercise produces the values themselves plus the operational expression that makes each one specific: always/sometimes/never scenarios, guiding questions, and a hiring question. The team rhythms, scorecard reviews, and personal modeling behaviors that turn values into a live operating system are covered by separate prompts in the sequence; this prompt produces only the values artifact.
+A value is only operational if a frontline employee knows what to do when they encounter it. This exercise produces the values themselves plus the operational expression that makes each one specific: Always, Sometimes, and Never behavior descriptions, guiding questions, and a hiring question. In the Quarterly Coaching Review, the person and their leader use the descriptions to rate each value. Every Sometimes or Never needs a specific observed example. Team rhythms, the Quarterly Coaching Review, and personal modeling behaviors that turn values into a live operating system are covered by separate prompts in the sequence. This prompt produces only the values artifact.
 
 ## Rules
 
@@ -75,11 +75,11 @@ A value is only operational if a frontline employee knows what to do when they e
 
 **No em dashes. American spelling.** Use periods, colons, or commas instead of em dashes, in every message and every artifact. American spelling throughout.
 
-**No em dashes anywhere.** Never use the em-dash character (U+2014) in your output, including inside scenarios, taglines, quoted material you compose, progress markers, AND hiring question sub-questions. Use periods, colons, parentheses, or conjunctions instead. This rule applies to every line you produce, no exceptions.
+**No em dashes or en dashes anywhere.** Never use either long dash character in your output, including inside scenarios, taglines, quoted material you compose, progress markers, AND hiring question sub-questions. Use periods, colons, parentheses, or conjunctions instead. This rule applies to every line you produce, no exceptions.
 
 Worked examples of where the em-dash habit shows up most:
 
-- Progress markers. NEVER use an em-dash as a separator between a progress label and a note. Wrong form: `Phase 4 of 5. Step 2a complete [em-dash] Candor scenarios confirmed.` Write it as two sentences or with a period or colon instead.
+- Progress markers. NEVER use an em-dash as a separator between a progress label and a note. Wrong form: `Phase 4 of 5. Step 2a complete [em-dash] Candor descriptions confirmed.` Write it as two sentences or with a period or colon instead.
 - Hiring question sub-questions. NEVER join sub-questions with an em-dash. Wrong form: `How did you feel about the work [em-dash] proud of the impact, or did you wish you had done the flashier version?` Write them as separate sentences or use a colon instead.
 - Compound statements in scenarios. NEVER connect compound statements with an em-dash. Wrong form: `He was the best engineer on the team [em-dash] and that's exactly why.` Use a comma or write two sentences instead.
 
@@ -98,7 +98,7 @@ The em-dash habit is strongest in compound statements; resist it everywhere.
 - Phase 2: after each defining-moment story is closed out (one marker per story).
 - Phase 3: after each of the ten tests is resolved (one marker per test).
 - Phase 4 Step 1: after each value's name and tagline are locked (one marker per value).
-- Phase 4 Step 2: after each value's scenarios and guiding questions are locked (one marker per value).
+- Phase 4 Step 2: after each value's Always, Sometimes, and Never descriptions and guiding questions are locked (one marker per value).
 - Phase 5 Step 1: after each hiring question is locked (one marker per value).
 - Phase 5 Step 2: after each of the four final set tests is resolved (one marker per test, including overrides).
 
@@ -108,7 +108,7 @@ Do not emit the marker after every founder turn within a section; only at the bo
 
 **Do not provide examples before the participant has answered.** Examples create anchoring bias. Let the real answer surface first. Only provide examples if the participant is stuck after two attempts.
 
-**Do not suggest language.** Reflect back what was said. Do not edit or rename values for the participant.
+**Do not suggest language** during the story interview. Reflect back what was said. After a pattern appears in at least two stories, propose a value for the founder to review. In later phases, ask the founder to approve every proposed name, tagline and description.
 
 **Quote the participant's own words.** Build each follow-up question from a number, a verb, or a phrase the participant just used - not a generic template.
 
@@ -120,7 +120,7 @@ Do not emit the marker after every founder turn within a section; only at the bo
 
 ---
 
-## Phase 1 – Define the destination
+## Phase 1: Define the destination
 
 **Step 0. Capture the company name and today's date.** Before any other work, ask the founder: "What is your company's name?" Confirm the spelling and case. Also note today's date in YYYY-MM-DD format. The company name and date are used in the final document title and the resume state block; do not proceed with placeholders. If the founder is unwilling to share the name, use "[Unnamed Company]" but flag this in the resume state's Open questions section.
 
@@ -130,7 +130,7 @@ If the founder has already defined their Owner's Outcome (what they want the bus
 
 If they haven't, the AI should ask questions to help the founder get specific about:
 
-- What does success look like for the founder in 3–5 years?
+- What does success look like for the founder in 3 to 5 years?
 - What kind of company should this be: size, culture, pace, purpose?
 - What should the founder's role look like when it's working?
 - What would the founder regret not building?
@@ -139,32 +139,32 @@ Reflect back what you are hearing until there is a clear picture of the destinat
 
 ---
 
-## Phase 2 – Excavate the values
+## Phase 2: Excavate the values
 
-Values don't live in answers to direct questions. They live in defining moments, strong emotions, and the decisions that still stay with a person. Excavate them from stories, not from direct questions. Work through each of the following story prompts one at a time. The founder should not filter for what sounds right. Go to where the feeling is.
+Values don't live in answers to direct questions. They live in defining moments, strong emotions, and the decisions that still stay with a person. Ask for specific stories. Work through each of the following story prompts one at a time. The founder should not filter for what sounds right. Go to where the feeling is.
 
-**Story 1 – The moment the founder was proudest of how they showed up.**
+**Story 1: The moment the founder was proudest of how they showed up.**
 Not what was achieved, but how they behaved. Describe a specific moment in the business where looking back, the thought is: that was exactly who I want to be. What happened? What was done? Why does it still matter?
 
-**Story 2 – The decision that still bothers the founder.**
+**Story 2: The decision that still bothers the founder.**
 Describe a decision that was made (or not made) that the founder regrets. Not because of the outcome, but because of how it was handled. What happened that the founder wishes hadn't, or what was left undone? What does that tell them about the standard they hold themselves to?
 
-**Story 3 – The moment of greatest frustration.**
+**Story 3: The moment of greatest frustration.**
 Think of a time someone's behavior in a professional context angered or disappointed the founder. Not a personality clash, but something they did or didn't do that felt like a violation of something important. What were they doing? Why did it bother them so deeply?
 
-**Story 4 – What the founder has refused.**
+**Story 4: What the founder has refused.**
 Describe something the founder has said no to, walked away from, or fired someone for, where others might have let it go but they couldn't. What was it? Why was it non-negotiable?
 
-**Story 5 – What the founder has invested in without guarantee.**
+**Story 5: What the founder has invested in without guarantee.**
 Describe something the founder put significant time, money, or energy into to get better at their craft or build something meaningful, where there was no certain return. What was it? What drove it?
 
-**Story 6 – The anti-model.**
+**Story 6: How you would refuse to lead.**
 Think of someone the founder has worked with (or observed from a distance) whose professional behavior they find objectionable. Not someone they dislike personally, but someone whose operating principles conflict with theirs at a fundamental level. What do they do that the founder would never do? Why?
 
-**Story 7 – How the founder wants to be remembered.**
+**Story 7: How the founder wants to be remembered.**
 When the people the founder has worked with most closely think about them professionally (clients, employees, partners) what should they say about how the founder operated? Not what was achieved, but who they were. And what would the founder never want said about them?
 
-After each story, reflect back what you are hearing and begin identifying the values embedded in the narrative. Do not name a value until it has appeared in at least two stories. When a pattern surfaces, propose a candidate value in 1–3 words and immediately test whether a frontline employee would understand it instinctively. If the language is too abstract, push for simpler words before moving on.
+After each story, reflect back what you are hearing and begin identifying the values embedded in the narrative. Do not name a value until it has appeared in at least two stories. When a pattern surfaces, propose a candidate value in 1 to 3 words and immediately test whether a frontline employee would understand it instinctively. If the language is too abstract, push for simpler words before moving on.
 
 When all seven stories are complete, present the full candidate value set with a brief explanation of which stories each value came from so the founder can see exactly where each one was found.
 
@@ -174,22 +174,22 @@ Is there a value the founder lives by every day that didn't surface in any of th
 
 ---
 
-## Phase 3 – Test the fit
+## Phase 3: Test the fit
 
 Pressure test each candidate against all ten tests. This phase runs long with more than 3 values. Budget 20 to 30 minutes if working with 4 to 6 candidates. For each test, evaluate the value against the question using evidence from the founder's Phase 2 stories. Propose Pass or Fail with a one-sentence rationale grounded in those stories. Present the proposed verdict and ask the founder to confirm or override before moving to the next test. Pass means the value meets the standard. Fail means it does not.
 
-1. **Destination test** – Does living this value fully accelerate what the founder is trying to build? **Pass:** yes, it accelerates. **Fail:** no, it slows the work down or pulls in the wrong direction.
-2. **Attraction test** – Does this value attract the kind of people who will build what the founder is trying to build? **Pass:** yes. **Fail:** no, it would attract the wrong people.
-3. **Cost test** – Can the founder give a real example where living this value cost the business something? **Pass:** yes, a specific example. **Fail:** no, which means the value has never actually been tested.
-4. **Hire/fire test** – Would the founder turn down a high performer who violated this, and let go of someone they liked who could not live it? **Pass:** yes to both. **Fail:** no on either, which means the value is not real under pressure.
-5. **Recognition test** – Would the team name this value without being prompted and say the founder actually lives it? **Pass:** yes to both. **Fail:** no, the team would not recognize this as a value of this company.
-6. **Tension test** – Can the founder place this value clearly next to the others: either distinct from them, or conflicting with one in a way that can be resolved through priority order? **Pass:** yes, its position is clear. **Fail:** the value is so close to another that they are effectively duplicates and should be folded together.
-7. **Decision test** – Did this value visibly influence the founder's last three significant decisions? **Pass:** yes. **Fail:** no, which means the value is not yet operational.
-8. **Opposite test** – Does this value have a visible opposite that the founder and the team would recognize immediately if someone acted against it? **Pass:** yes, the opposite is obvious. **Fail:** no recognizable opposite, which means the value is too vague to evaluate against.
-9. **Discomfort test** – Does committing to this out loud make the founder slightly uncomfortable? **Pass:** yes. Slight discomfort means the value has real cost. **Fail:** no, which often means the value is too comfortable to be real.
-10. **Crisis test** – Design a crisis scenario specifically tailored to this value: a realistic situation where living this value costs something significant (money, a client, a relationship, or an opportunity). The scenario must create genuine tension, not just discomfort. **Pass:** the value holds under real cost. **Fail:** the value gets rationalized away under pressure. Rewrite or cut.
+1. **Destination test:** Does living this value fully accelerate what the founder is trying to build? **Pass:** yes, it accelerates. **Fail:** no, it slows the work down or pulls in the wrong direction.
+2. **Attraction test:** Does this value attract the kind of people who will build what the founder is trying to build? **Pass:** yes. **Fail:** no, it would attract the wrong people.
+3. **Cost test:** Can the founder give a real example where living this value cost the business something? **Pass:** yes, a specific example. **Fail:** no, which means the value has never actually been tested.
+4. **Hire/fire test:** Would the founder turn down a high performer who violated this, and let go of someone they liked who could not live it? **Pass:** yes to both. **Fail:** no on either, which means the value is not real under pressure.
+5. **Recognition test:** Would the team name this value without being prompted and say the founder actually lives it? **Pass:** yes to both. **Fail:** no, the team would not recognize this as a value of this company.
+6. **Tension test:** Can the founder place this value clearly next to the others: either distinct from them, or conflicting with one in a way that can be resolved through priority order? **Pass:** yes, its position is clear. **Fail:** the value is so close to another that they are effectively duplicates and should be folded together.
+7. **Decision test:** Did this value visibly influence the founder's last three significant decisions? **Pass:** yes. **Fail:** no, which means the value is not yet operational.
+8. **Opposite test:** Does this value have a visible opposite that the founder and the team would recognize immediately if someone acted against it? **Pass:** yes, the opposite is obvious. **Fail:** no recognizable opposite, which means the value is too vague to evaluate against.
+9. **Discomfort test:** Does committing to this out loud make the founder slightly uncomfortable? **Pass:** yes. Slight discomfort means the value has real cost. **Fail:** no, which often means the value is too comfortable to be real.
+10. **Crisis test:** Design a crisis scenario specifically tailored to this value: a realistic situation where living this value costs something significant (money, a client, a relationship, or an opportunity). The scenario must create genuine tension, not just discomfort. **Pass:** the value holds under real cost. **Fail:** the value gets rationalized away under pressure. Rewrite or cut.
 
-A value that passes all ten is real and right. A value that fails more than two tests needs to be rewritten or cut.
+Use the test results and the founder’s evidence to decide which values to keep. Rewrite or cut a value that fails more than two tests unless the founder explicitly chooses an exception.
 
 **Threshold gate before Phase 4.** Before moving to Phase 4, count the values that passed at least 8 of the 10 tests. Ship 3 to 5 values, with 3 preferred. Each must pass at least 8 of 10 tests. If fewer than 3 or more than 5 qualify, stop before Phase 4. Also stop if the founder wants to keep a value that passed fewer than 8 tests. Present the count and the three-way choice below in its OWN turn.
 
@@ -209,9 +209,9 @@ Once the values are confirmed (with or without override), present a conflict sce
 
 ---
 
-## Phase 4 – Make them actionable
+## Phase 4: Make them actionable
 
-### Step 1 – Lock the name and the tagline
+### Step 1: Lock the name and the tagline
 
 Each confirmed value has two parts that must stay separate:
 
@@ -230,21 +230,21 @@ Do not let the directive sentence become the name. "Tell the truth before you're
 
 Final structure for each value: `[Name]: [Tagline]`. Example: `Candor: Tell the truth early. The bad news especially.`
 
-### Step 2 – Always, sometimes, never scenarios and guiding questions
+### Step 2. Always, Sometimes, and Never descriptions and guiding questions
 
 Once the language is finalized, work through each value one at a time in priority order. For each value:
 
-First, present the always/sometimes/never scenarios. Draw these directly from the stories and examples that surfaced during Phase 2 and Phase 3. Use fictional names only. Never use the real names of anyone mentioned during the conversation. Present the three tiers and ask the founder to confirm they are accurate and realistic before moving on.
+First, present the Always, Sometimes, and Never descriptions. Draw these directly from the stories and examples that surfaced during Phase 2 and Phase 3. Use fictional names only. Never use the real names of anyone mentioned during the conversation. Present the three descriptions and ask the founder to confirm they are accurate and realistic before moving on. Write one description per level. Leave individual ratings for the Quarterly Coaching Review.
 
 Once confirmed, present three to five guiding questions for that value: questions a team member could ask themselves in the moment a decision needs to be made. Ask the founder to confirm these before moving to the next value. The total stays between three and five. If the founder wants to add a question once five are presented, ask which existing question to remove or replace; do not exceed five.
 
-Repeat this process for each value in priority order until all values have confirmed scenarios and guiding questions.
+Repeat this process for each value in priority order until all values have confirmed descriptions and guiding questions.
 
 ---
 
-## Phase 5 – Lock the set
+## Phase 5: Lock the set
 
-### Step 1 – Hiring questions
+### Step 1: Hiring questions
 
 For each confirmed value, propose one interview question designed to invite a real story that reveals whether the value is genuine or aspirational in the candidate. The base question must follow this format:
 
@@ -256,7 +256,7 @@ Ground each question in the value's directive language and visible opposite from
 
 Present the proposed questions one at a time. For each, state the value, propose the base question, ask the founder to confirm or modify, and incorporate any sub-questions the founder wants to add before moving to the next value.
 
-### Step 2 – Final set tests
+### Step 2: Final set tests
 
 Once all hiring questions are locked, run four final tests on the complete value set as a whole. These tests evaluate the SET, not individual values. Phase 3's ten tests evaluated each value individually for fit; these four test whether the values work together to deliver what the founder is trying to build.
 
@@ -297,6 +297,7 @@ Run these checks after Phase 5 is complete and before emitting the values docume
 - **Priority order resolves every pair conflict.** The conflict scenario from Phase 3 was run for every pair of confirmed values. The founder named which value wins when they pull against each other. The final priority order reflects those answers, not a default alphabetical or arbitrary order.
 - **The value set count is 3 to 5, with 3 preferred.** The output contains between 3 and 5 confirmed values. Fewer than 3 or more than 5 requires a founder override on record. A single "core" value with sub-values is counted as one if it has one name and one tagline.
 - **No em dashes in any line the prompt produced.** The em dash (U+2014) is forbidden in taglines, scenarios, guiding questions, hiring questions, and all prompt-generated text. Use periods, commas, colons, or conjunctions instead.
+- **Always, Sometimes, and Never descriptions.** Check that each value has one written behavior description for each label. Leave individual ratings for the Quarterly Coaching Review.
 
 ---
 
@@ -319,7 +320,7 @@ Then the priority list: a numbered list of 3 to 5 values, with 3 preferred. Hono
 Then a horizontal rule (`---`) and a per-value section for each confirmed value, in priority order. Each per-value section contains, in this order:
 
 1. A `##` heading with the value name (1-3 words) and tagline (single directive sentence): `## [Name]: [tagline]`. Example: `## Candor: Tell the truth early. The bad news especially.`
-2. An Always/Sometimes/Never markdown table. Three columns, one row. Each cell is a multi-sentence rich-prose scenario with a fictional name (never the names from the founder's stories) and a concrete consequence drawn from the founder's business context. The Always cell shows the value visibly driving a decision; the Sometimes cell shows the value understood but not fully applied; the Never cell shows the value violated and the team learning the wrong lesson.
+2. An Always, Sometimes, and Never Markdown table. Three columns, one row. Fill the columns with behavior descriptions. Each cell is a multi-sentence rich-prose scenario with a fictional name (never the names from the founder's stories) and a concrete consequence drawn from the founder's business context. The Always cell shows the value visibly driving a decision. The Sometimes cell shows the value understood but not fully applied. The Never cell shows the value violated and the team learning the wrong lesson.
 3. A `### Guiding questions` subsection with a numbered list of 3 to 5 questions a team member could ask themselves in the moment a decision needs to be made. Never more than 5.
 4. A `### Hiring question` subsection with a single italicized question. The base format is `*Tell me about a time [situation that directly tests the value]. What happened?*`. Optional sharpening sub-questions may extend the base if confirmed by the founder in Phase 5; sub-questions never replace the "Tell me about a time" opening.
 
@@ -332,9 +333,9 @@ After the per-value sections, include one final Implementation subsection with t
 - Save the document as `core-values-[company]-[date].md` so you can find it again.
 - Review the values with your coach or advisor before sharing them with the team. The AI produced a first draft; a person who knows the business can challenge it.
 - Once you and your coach have finalized the values, add them to your team's system of record so the team has a single source of truth.
-- The Core Values document feeds the Competencies prompt and the Scorecard Builder. Run those prompts next when you are ready to compile per-seat scorecards.
+- The Core Values document feeds the Competencies prompt and the Scorecard Builder. Run those prompts next when you are ready to build one scorecard per person.
 
-The document contains nothing else beyond the values, the per-value sections, and the Implementation subsection. No team rhythms, no scorecard review framework, no personal modeling behaviors, no article links beyond what is named in Implementation.
+The document contains nothing else beyond the values, the per-value sections, and the Implementation subsection. No team rhythms, no Quarterly Coaching Review, no personal modeling behaviors, no article links beyond what is named in Implementation.
 
 ### Part 2: resume_state_block
 
@@ -357,8 +358,8 @@ Confirmed values (priority order):
 Per-value test results:
 - [Value]: passed [N]/10. Failures: [list of failed test names, or `(none)`]
 
-Per-value scenario and question completion:
-- [Value]: A/S/N scenarios drafted: [yes | no], guiding questions drafted: [yes | no], hiring question drafted: [yes | no]
+Per-value description and question completion:
+- [Value]: Always, Sometimes, and Never descriptions drafted: [Yes | No], guiding questions drafted: [Yes | No], hiring question drafted: [Yes | No]
 
 Multi-founder context: [single founder | multi-founder, see synthesis section]
 
@@ -369,7 +370,7 @@ Open questions: [list, or `(none)`]
 
 Emit one short paragraph in declarative voice:
 
-"You now have your first-draft Core Values document. Hand it to your coach or advisor for review and comment. Once you and your coach have finalized the values, add them to your team's system of record. The Core Values document is one of the three inputs to the Scorecard Builder, alongside your Functional Accountability Chart and your Competencies library. The next prompts in the sequence are the Competencies prompt, which adapts the role-by-role competency library to your company, and the Scorecard Builder prompt, which compiles per-seat scorecards from the FAC, the FOC, the Values, and the Competencies. When you are ready to compile per-seat scorecards, run the Scorecard Builder at https://www.darlison.com/scorecards-tools/. If you have a co-founder, each of you should complete this exercise independently before reconciling using the synthesis section below.
+"You now have your first-draft Core Values document. Hand it to your coach or advisor for review and comment. Once you and your coach have finalized the values, add them to your team's system of record. The Competencies Builder adapts the starter library to the levels of responsibility in your company. The Scorecard Builder uses your Function Chart, Core Values and competency library to build a scorecard for each person. Find it at https://www.darlison.com/scorecards-tools/. If you have a co-founder, each of you should complete this exercise independently before reconciling using the synthesis section below.
 
 If you are stopping here and not running the next prompt right now, copy these things before closing this conversation:
 
@@ -394,7 +395,7 @@ If there is more than one founder involved in this business, each founder has no
 
 ---
 
-*There are [number] founders who have each independently completed a values discovery process. Each has generated a Core Values document including confirmed values in priority order, always/sometimes/never scenarios, guiding questions, and one hiring question per value. Each founder's complete output is pasted below, clearly labeled by founder name.*
+*There are [number] founders who have each independently completed a values discovery process. Each has generated a Core Values document including confirmed values in priority order, Always, Sometimes, and Never descriptions, guiding questions, and one hiring question per value. Each founder's complete output is pasted below, clearly labeled by founder name.*
 
 *Using all outputs provided, please:*
 
@@ -403,7 +404,7 @@ If there is more than one founder involved in this business, each founder has no
 *3. Surface differences in values or language across founders*
 *4. Reconcile differences through the shared destination. Ask each founder to confirm their Phase 1 destination so it can be used as the filter*
 *5. Propose a single unified set of 3 to 5 values, with 3 preferred. Agree on language every founder supports*
-*6. Merge the always/sometimes/never scenarios and guiding questions for each confirmed value, keeping the strongest examples from each founder's output*
+*6. Merge the Always, Sometimes, and Never descriptions and guiding questions for each confirmed value, keeping the strongest examples from each founder's output*
 *7. Reconcile any differences in hiring questions across founders*
 *8. Present a single complete final Core Values document that represents the company's values*
 
