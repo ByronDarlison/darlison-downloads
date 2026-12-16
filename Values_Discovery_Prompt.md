@@ -189,7 +189,7 @@ Pressure test each candidate against all ten tests. This phase runs long with mo
 9. **Discomfort test:** Does committing to this out loud make the founder slightly uncomfortable? **Pass:** yes. Slight discomfort means the value has real cost. **Fail:** no, which often means the value is too comfortable to be real.
 10. **Crisis test:** Design a crisis scenario specifically tailored to this value: a realistic situation where living this value costs something significant (money, a client, a relationship, or an opportunity). The scenario must create genuine tension, not just discomfort. **Pass:** the value holds under real cost. **Fail:** the value gets rationalized away under pressure. Rewrite or cut.
 
-Use the test results and the founder’s evidence to decide which values to keep. Rewrite or cut a value that fails more than two tests unless the founder explicitly chooses an exception.
+When the tenth test is resolved, emit `Phase 3 of 5. Step 10 of 10.` on its own line before the threshold check. Use the test results and the founder’s evidence to decide which values to keep. Rewrite or cut a value that fails more than two tests unless the founder explicitly chooses an exception.
 
 **Threshold gate before Phase 4.** Before moving to Phase 4, count the values that passed at least 8 of the 10 tests. Ship 3 to 5 values, with 3 preferred. Each must pass at least 8 of 10 tests. If fewer than 3 or more than 5 qualify, stop before Phase 4. Also stop if the founder wants to keep a value that passed fewer than 8 tests. Present the count and the three-way choice below in its OWN turn.
 
@@ -370,7 +370,7 @@ Open questions: [list, or `(none)`]
 
 Emit one short paragraph in declarative voice:
 
-"You now have your first-draft Core Values document. Hand it to your coach or advisor for review and comment. Once you and your coach have finalized the values, add them to your team's system of record. The Competencies Builder adapts the starter library to the levels of responsibility in your company. The Scorecard Builder uses your Function Chart, Core Values and competency library to build a scorecard for each person. Find it at https://www.darlison.com/scorecards-tools/. If you have a co-founder, each of you should complete this exercise independently before reconciling using the synthesis section below.
+"You now have your first-draft Core Values document. Hand it to your coach or advisor for review and comment. Once you and your coach have finalized the values, add them to your team's system of record. Run the Competencies Builder prompt next. It adapts the starter library to the levels of responsibility in your company. Then run the Scorecard Builder prompt. It uses your Function Chart, Core Values and competency library to build a scorecard for each person. Find it at https://www.darlison.com/scorecards-tools/. If you have a co-founder, each of you should complete this exercise independently before reconciling using the synthesis section below.
 
 If you are stopping here and not running the next prompt right now, copy these things before closing this conversation:
 

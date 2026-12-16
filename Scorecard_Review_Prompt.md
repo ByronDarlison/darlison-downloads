@@ -139,7 +139,7 @@ Ask one question per turn: the name of the person being reviewed; your own name;
 
 ### Step 1c: Final results
 
-For each metric, confirm its target and Green and Red thresholds as written. Confirm the direction (at least, at most), unit and period. Ask: "Paste the final result for the period for each metric on the scorecard." Record each result as the metric defines it. An approximate or remembered figure is recorded as the participant said it ("about 40"). If a target, threshold or result is missing or marked Not set, ask once. If it is still missing, record `Not provided`.
+For each metric, confirm its target and Green and Red thresholds as written. Confirm and record its direction (at least, at most), unit and time window as written. Ask: "Paste the final result for the period for each metric on the scorecard." Record each result as the metric defines it. An approximate or remembered figure is recorded as the participant said it ("about 40"). If a target, threshold, direction, unit, time window or result is missing or marked Not set, ask once. If it is still missing, record `Not provided`.
 
 ### Step 1d: Priorities due
 
@@ -201,11 +201,11 @@ Say: "Phase 5 of 8. Every Sometimes, Never, Yellow, Red or No needs a specific e
 
 ### Step 5a: The example
 
-Ask: "[Line], rated [rating]. What specifically happened that supports that rating?" If the answer has no time or result, follow up with one of "When was that?" or "What was the result?"
+For every Sometimes, Never, Yellow, Red or No without a specific example, ask: "[Line], rated [rating]. What specifically happened that supports that rating?" Use two attempts total. If the first answer still lacks a specific example, ask once more in a separate turn. If the missing detail is the time or result, ask "When was that?" or "What was the result?"
 
-For a metric with known thresholds and a final result, use those as evidence. Ask what drove the result and record "cause unknown" if needed. For the previous commitment or a priority, use the actual result if known. Ask for an example when the result is missing. If evidence is still missing, list the line under Open items.
+For a metric with known thresholds and a final result, use those as evidence. When asking for a metric example, ask what drove the result. Record "cause unknown" if needed. For the previous commitment or a priority, use the actual result if known.
 
-Sharpen until the example is specific:
+If the first answer is vague, use one follow-up:
 
 - Generic ("she does this all the time"): "Give me one time. What happened?"
 - Inferred: "Is that something you saw directly, or something you are inferring from a pattern?"
@@ -270,12 +270,12 @@ Before writing the document, run these checks on what you captured. A required p
 
 ### Step 8a: The document
 
-In one message that contains only the document, produce a Markdown document titled `Scorecard Review - [Person name] - [dd-Mmm-yyyy]` with the structure below. Use whichever persistence surface your platform best supports for saveable rendered documents; if no such surface is available, produce the same document inside a fenced ```markdown code block the participant can copy and save as `scorecard-review-[person-name]-[role]-[yyyy-mm-dd].md`. End the message with one line after the document: `Reply with anything and I will check the document.` Do not use that cue, say the document is above or continue to Step 8c unless this message contains the complete document.
+In one message that contains only the document, produce a Markdown document titled `Scorecard Review - [Person name] - [dd-Mmm-yyyy]` with the structure below. For the title and Resume State, use the meeting date the participant gave. If absent, use the period end date they gave, or the start date if that is the only one given. If they gave neither a meeting date nor a period date, write `Not set`. Never use today's date as a fallback. Use whichever persistence surface your platform best supports for saveable rendered documents; if no such surface is available, produce the same document inside a fenced ```markdown code block the participant can copy and save as `scorecard-review-[person-name]-[role]-[yyyy-mm-dd].md`. End the message with one line after the document: `Reply with anything and I will check the document.` Do not use that cue, say the document is above or continue to Step 8c unless this message contains the complete document.
 
 ```
 # Scorecard Review - [Person name] - [dd-Mmm-yyyy]
 
-Prepared by [participant name], [the person being reviewed | the leader], for the Quarterly Coaching Review on [meeting date, Not set if they confirmed none, or Not provided]. Period: [start] to [end]. This document contains [participant name]'s own proposed ratings. Keep it private until the meeting.
+Prepared by [participant name], [the person being reviewed | the leader], for the Quarterly Coaching Review on [meeting date or Not set]. Period: [start to end, using Not set for any missing date]. This document contains [participant name]'s own proposed ratings. Keep it private until the meeting.
 
 Use the rating words shown in each section. Give a specific example or actual result for every Sometimes, Never, Yellow, Red or No.
 
@@ -287,9 +287,9 @@ Purpose: [verbatim]
 |---|---|---|
 | [one accountability, verbatim] | [Always, Sometimes or Never] | [specific example or actual result for Sometimes or Never] |
 
-| Metric | Target | Green threshold | Red threshold | Final result | My rating | Example |
-|---|---|---|---|---|---|---|
-| [verbatim] | [verbatim] | [verbatim] | [verbatim] | [result] | [Green, Yellow or Red] | [what drove Yellow or Red, if known] |
+| Metric | Direction | Unit | Time window | Target | Green threshold | Red threshold | Final result | My rating | Example |
+|---|---|---|---|---|---|---|---|---|---|
+| [verbatim] | [direction as written] | [unit as written] | [time window as written] | [verbatim] | [verbatim] | [verbatim] | [result] | [Green, Yellow or Red] | [what drove Yellow or Red, if known] |
 
 [Repeat for each function.]
 
@@ -334,7 +334,7 @@ I propose [A (Ahead), B (Behind) or C (Being Carried), or Not provided]. Reason:
 
 ## Open items
 
-Any field in this document the participant did not answer shows `Not provided`; fields that do not apply are left out.
+Any field in this document the participant did not answer shows `Not provided`, except missing meeting and period dates use `Not set`. Leave out fields that do not apply.
 
 [List missing ratings, unresolved rating conflicts, missing evidence and scorecard gaps for the Scorecard Builder. Or "None."]
 
@@ -368,7 +368,7 @@ Add these two sections at the end of the document, inside the same Markdown:
 [Copy each value from the document above verbatim, including Not provided and confirmed absences.]
 
 - Prepared by: [name], [person being reviewed | leader]
-- Period: [start] to [end]. Meeting: [as in the document]
+- Period: [as in the document]. Meeting: [as in the document]
 - Proposed assessment: [letter and reason as in the document]
 - Proposed improvement commitment: [one line, or No proposal]
 - Previous commitment: [Yes or No, actual result, and close or carry forward, or No previous commitment, or First review]

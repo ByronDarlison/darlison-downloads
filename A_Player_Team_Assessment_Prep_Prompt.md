@@ -95,7 +95,7 @@ Ask one question at a time. Use material the leader already gave you.
 
 ### Step 2: Function Chart
 
-Ask whether scorecards exist for the people being assessed. A scorecard says what a person owns and how to tell if they delivered it. Then ask whether they have recorded Quarterly Coaching Reviews for those scorecards. A review records the ratings, examples and manager’s judgment. Ask the leader to share what they have.
+Ask whether scorecards exist for the people being assessed. A scorecard says what a person owns and how to tell if they delivered it. Always ask for any recorded Quarterly Coaching Reviews, even if there are no scorecards. Ask the leader to share any ratings, examples and manager judgments from those reviews.
 
 If no scorecards exist, ask whether they have a Function Chart. It names the functions, owners and numbers. Take its figures as supporting evidence alongside job descriptions, results and observations.
 
@@ -111,9 +111,9 @@ Use agreed Core Values when available at any stage. Otherwise keep the row provi
 
 ## Phase 2: Identify the team
 
-Ask for the team or group being assessed and the assessment date. Ask: "Who is in the assessment? Give each person’s name and role." If a team list was supplied, read it back and ask the leader to confirm it. If a Function Chart was supplied, use it to help check the list. Ask about people the chart does not name.
+Ask for the team or group being assessed and the assessment date. Ask: "Who is in the assessment? Give each person’s name and role." Use any supplied team list. If a Function Chart was supplied, use it to help check the list. Ask about people the chart does not name.
 
-Confirm the final list before proceeding.
+If the leader cannot give a name, use the role title as a placeholder. Read back and confirm each person's name or placeholder and their role before proceeding. Mark each role placeholder in the team summary table.
 
 ### Manager roster
 
@@ -182,7 +182,7 @@ Then ask, one at a time:
 3. "When will you check whether the change has happened?"
 4. "What is the decision or completion date?"
 
-Record the answers as a simple action plan for each person. If an answer is missing, record it as open.
+Record the answers as a simple action plan for each person. When Values drive a C placement, ask what decision the leader will make about the person's fit with the team's values. Confirm who will make the decision and when, one question at a time. Put the values-fit decision, its owner and its date in the plan. If an answer is missing, record it as open.
 
 ## Tests
 
