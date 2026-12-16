@@ -115,6 +115,8 @@ Ask for the team or group being assessed and the assessment date. Ask: "Who is i
 
 If the leader cannot give a name, use the role title as a placeholder. Read back and confirm each person's name or placeholder and their role before proceeding. Mark each role placeholder in the team summary table.
 
+If the leader still cannot give any names or roles after you have asked twice, end the session. Emit exactly this as the last line: `Session ended without a team roster. Start a new conversation when you have each person's name and role.` After it, the conversation is over. If the participant writes again, reply only with that line.
+
 ### Manager roster
 
 After the team list is confirmed, capture who manages each person. Ask: "For each person on the list, who is their direct manager? If you manage all of them, say so once and we move on." Record the answer as a per-person Manager field on the roster and carry it forward into Phase 4. If the leader says they manage everyone on the list, record that and do not re-ask per person.
@@ -180,7 +182,7 @@ Then ask, one at a time:
 1. "What specific change would move [name] toward A-Player?"
 2. "Who will have the conversation with [name]? [If the Phase 2 Manager Roster names a single manager for this person, pre-fill it: 'By default, [manager name], based on your manager roster. Confirm or name a different owner.']"
 3. "When will you check whether the change has happened?"
-4. "What is the decision or completion date?"
+4. "What is the decision or completion date?" When you ask about a C on the grid, propose a date about 30 days after the assessment date. If the leader wants a later date, ask once why and record the reason.
 
 Record the answers as a simple action plan for each person. When Values drive a C placement, ask what decision the leader will make about the person's fit with the team's values. Confirm who will make the decision and when, one question at a time. Put the values-fit decision, its owner and its date in the plan. If an answer is missing, record it as open.
 

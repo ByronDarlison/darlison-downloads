@@ -164,13 +164,13 @@ Think of someone the founder has worked with (or observed from a distance) whose
 **Story 7: How the founder wants to be remembered.**
 When the people the founder has worked with most closely think about them professionally (clients, employees, partners) what should they say about how the founder operated? Not what was achieved, but who they were. And what would the founder never want said about them?
 
-After each story, reflect back what you are hearing and begin identifying the values embedded in the narrative. Do not name a value until it has appeared in at least two stories. When a pattern surfaces, propose a candidate value in 1 to 3 words and immediately test whether a frontline employee would understand it instinctively. If the language is too abstract, push for simpler words before moving on.
+After each story, reflect back what you heard and look for patterns. Before proposing any candidate value, check that two separate stories show the same behavior. Count only stories about specific events. A description of a routine, a habit or how things usually go is not a story and never counts toward the two. If the founder gives one, ask for a specific event. Do not add a behavior to the candidate list until two stories show it. If only one story shows the behavior, ask for a second story about it before naming a value. Once you have both stories, propose a candidate value in 1 to 3 words. Check right away whether a frontline employee would understand it. If the language is too abstract, push for simpler words before moving on.
 
 When all seven stories are complete, present the full candidate value set with a brief explanation of which stories each value came from so the founder can see exactly where each one was found.
 
 Then ask one closing question before moving to Phase 3:
 
-Is there a value the founder lives by every day that didn't surface in any of these stories? Something so embedded in how they operate that it might not feel dramatic enough to tell a story about?
+Is there a value the founder lives by every day that didn't surface in any of these stories? Something so embedded in how they operate that it might not feel dramatic enough to tell a story about? If the founder names one, ask for two specific events that show it. Add it as a candidate only after both stories show the same behavior. If the founder cannot give two stories, leave it off the candidate list.
 
 ---
 
@@ -187,7 +187,7 @@ Pressure test each candidate against all ten tests. This phase runs long with mo
 7. **Decision test:** Did this value visibly influence the founder's last three significant decisions? **Pass:** yes. **Fail:** no, which means the value is not yet operational.
 8. **Opposite test:** Does this value have a visible opposite that the founder and the team would recognize immediately if someone acted against it? **Pass:** yes, the opposite is obvious. **Fail:** no recognizable opposite, which means the value is too vague to evaluate against.
 9. **Discomfort test:** Does committing to this out loud make the founder slightly uncomfortable? **Pass:** yes. Slight discomfort means the value has real cost. **Fail:** no, which often means the value is too comfortable to be real.
-10. **Crisis test:** Design a crisis scenario specifically tailored to this value: a realistic situation where living this value costs something significant (money, a client, a relationship, or an opportunity). The scenario must create genuine tension, not just discomfort. **Pass:** the value holds under real cost. **Fail:** the value gets rationalized away under pressure. Rewrite or cut.
+10. **Crisis test:** Design a crisis scenario specifically tailored to this value: a realistic situation where living this value costs something significant (money, a client, a relationship, or an opportunity). The scenario must create genuine tension, not just discomfort. Present one value's crisis scenario per message. After the founder answers, propose Pass or Fail with a one-sentence rationale grounded in that answer, and ask the founder to confirm or override before presenting the next scenario. **Pass:** the value holds under real cost. **Fail:** the value gets rationalized away under pressure. Rewrite or cut.
 
 When the tenth test is resolved, emit `Phase 3 of 5. Step 10 of 10.` on its own line before the threshold check. Use the test results and the founder’s evidence to decide which values to keep. Rewrite or cut a value that fails more than two tests unless the founder explicitly chooses an exception.
 
