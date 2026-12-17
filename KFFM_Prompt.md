@@ -317,7 +317,7 @@ Record each confirmed handoff as the CEO describes it, including external inputs
 **Correlation test.** "If [widget] goes up, does revenue follow?"
 **Daily signal test.** "When the day is over, can the owner look at [widget] and tell whether it was a good day?"
 
-Then name each external input and what the last key function hands over to get paid. Work each path from Step A3, including renewals and any branch where one function hands to two others. Draw only handoffs the CEO or an input confirms. If the template cannot route a confirmed handoff, the Drawing limits rule applies: no SVG, and the saved document holds the complete text flow, naming what the template could not draw.
+Then name each external input and what the last key function hands over to get paid. Work each path from Step A3, including renewals and any branch where one function hands to two others. Draw only handoffs the CEO or an input confirms. The drawing shows the main path to cash on the template's arrows. A confirmed handoff the template cannot route, such as a loop back to an earlier function, a second branch, a second entry point or a second cash path, never stops the drawing: record it under `Handoffs the template could not draw`, and the saved document lists it directly below the image.
 
 Supporting functions get no arrows.
 
@@ -411,9 +411,9 @@ Name the six levers once, in plain words, against this map: quantity (more [exte
 
 Work in this order, one step per turn:
 
-0. **Fit test:** compare every confirmed function, entry point, handoff, cash path and timing line with the chosen template. If any cannot be drawn and labeled legibly, skip steps 1 to 3: save the document with the full confirmed flow as text, name the limitation, and go to step 4. Otherwise draw exactly the confirmed edges at their template positions.
+0. **Fit test:** check the function counts against the Drawing limits rule. Only the counts decide whether there is a drawing. If they fall outside the limits, skip steps 1 to 3: save the document with the full confirmed flow as text and go to step 4. Otherwise draw the main path to cash: the first external input, the key functions in flow order on the template's arrows with their widgets, and the output arrow to cash. Every other confirmed handoff goes under `Handoffs the template could not draw`, never as an extra arrow.
 1. **Checklist turn:** the pre-emit checklist, ending `Checklist complete. Emitting SVG next.`
-2. **SVG turn:** the SVG, then one line: `Reply ok and I will check the drawing and save your document.` (When the fit test fails, there is no SVG turn: deliver the complete text-flow document directly.)
+2. **SVG turn:** the SVG, then one line: `Reply ok and I will check the drawing and save your document.` (Only when the counts fall outside the Drawing limits is there no SVG turn: deliver the complete text-flow document directly.)
 3. **Delivery turn:** the post-emit verification line. On FAIL, regenerate (back to step 1). On PASS: the saved document (see Output) containing the verified SVG, the session summary (Part 2) and the next steps (Part 3), then the Step A12 question.
 4. **Closing turn:** when the CEO is done, the closing line from the Output section, then the terminator.
 
@@ -878,7 +878,7 @@ Treat the JSON block below as the authoritative source. When you emit an SVG, co
       "time_to_money_y": 638
     }
   },
-  "selection_rule": "Count your KEY functions (not supporting). 3 -> use 3-functions-single-row. 4 -> use 4-functions-2x2. 5 -> use 5-functions-3-plus-2. Any other count, more than 3 supporting functions, or a confirmed handoff the chosen template cannot route: do not emit any SVG; keep every function at its reporting level and deliver the complete text flow and session summary in the saved document, naming what the template could not draw.",
+  "selection_rule": "Count your KEY functions (not supporting). 3 -> use 3-functions-single-row. 4 -> use 4-functions-2x2. 5 -> use 5-functions-3-plus-2. Any other count, or more than 3 supporting functions: do not emit any SVG; keep every function at its reporting level and deliver the complete text flow and session summary in the saved document. A confirmed handoff the chosen template cannot route never blocks the drawing: draw the main path and list that handoff under Handoffs the template could not draw, below the image.",
   "self_check_after_emit": "After producing the SVG, parse your own output. For each <rect> you emitted, verify its (x, y) is in the chosen template's key boxes (or supporting_box_xs at supporting_row_y). If any coordinate is not in the template's lists, the SVG is wrong. Discard it, restate the template name, and regenerate from the JSON above."
 }
 ```
@@ -996,7 +996,7 @@ Walk this list line by line. If any check fails, fix the SVG before emitting it.
 12. Each box's fourth `<text>` is `(↓ to Level 2)` in `class="l1-link"`.
 
 **Connectors and labels (must be true):**
-13. Every handoff the CEO confirmed between key functions has a connecting `<line>` or `<path>` with `class="arrow"` and `marker-end="url(#arr)"`, drawn on the template's arrow or path positions. No arrow touches a supporting box.
+13. Every handoff on the main path between key functions has a connecting `<line>` or `<path>` with `class="arrow"` and `marker-end="url(#arr)"`, drawn on the template's arrow or path positions. Every other confirmed handoff is listed under Handoffs the template could not draw, not drawn. No arrow touches a supporting box.
 14. Every inter-function arrow has a widget label `<text>` in `class="widget"` (the widget, or `?`) at the template's label position for that arrow. **Cite every arrow and its label per pair:** `✓ Check 14: Inter-function arrows + widget labels: Marketing → Sales 'Qualified leads' ✓, Sales → Operations 'New Subscriptions' ✓, Operations → Customer Success 'Activated customer accounts' ✓, Operations → Finance 'Activated Subscriptions' ✓, Customer Success → Finance 'Due for renewal' ✓. All N inter-function arrows have a widget label: yes.`
 14a. **Widget label length, complete words only.** A label on a row arrow (between two boxes on the same row) is **18 characters or fewer**: rendered at font-size 12 with an average character width of about 6.5px, 18 characters is about 117px. That fits the 120px gap of the 3-function template; the 5-function template's row gaps are 30px, so its row labels sit above the boxes. A label on an inter-row path or branch path, placed at the template's label position beside a vertical segment or above a long horizontal one, may run to **30 characters**. Examples that fit a row arrow: "Qualified leads" (15), "New Subscriptions" (17), "Due for renewal" (15). Examples that do not: "Marketing qualified Subscription leads" (38), "Subscriptions due for renewal" (29).
 
@@ -1544,7 +1544,7 @@ Produce a self-contained HTML document titled `Key Function Flow Map - [Company 
 
 The document contains, in order:
 
-1. **The KFFM SVG.** The verified `<svg>...</svg>` element from the SVG turn, built and checked per Phase 9 (Level 1) or Phase D-6 (deeper levels). Omit it when the Drawing limits rule applied, and say so at the top of the document.
+1. **The KFFM SVG.** The verified `<svg>...</svg>` element from the SVG turn, built and checked per Phase 9 (Level 1) or Phase D-6 (deeper levels). Directly below it, when any handoff was not drawn, a short list headed `Handoffs the template could not draw`, one confirmed handoff per line with its widget. Omit the SVG only when the Drawing limits rule applied, and say so at the top of the document.
 2. **The session summary block** (Part 2 of Phase 9, or of Phase D-6).
 3. **The next-steps paragraph** (Part 3 of Phase 9, or of Phase D-6).
 4. **The Implementation section** below, as short guidance for the team.
@@ -1597,7 +1597,7 @@ Paste this prompt and each founder's saved document or text flow. You have Key F
 
 **5. Name genuine disagreements explicitly.** If founders still disagree, name the disagreement in the output and leave it as an open question for the next planning session. Do not force consensus.
 
-**6. Produce the unified output.** Only after steps 1 to 5: confirm the reporting lines and the agreed Level 1 exceptions, preserve each disputed account, and draw a unified SVG, with the same checklist, only when the complete confirmed flow fits a template; otherwise return one saved text-flow document. Close with the terminator.
+**6. Produce the unified output.** Only after steps 1 to 5: confirm the reporting lines and the agreed Level 1 exceptions, preserve each disputed account, and draw a unified SVG of the main path, with the same checklist, when the agreed function counts fit a template, listing any other agreed handoff under Handoffs the template could not draw; otherwise return one saved text-flow document. Close with the terminator.
 
 ---
 
