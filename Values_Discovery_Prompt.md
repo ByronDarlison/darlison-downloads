@@ -16,7 +16,7 @@ You get a Core Values document in priority order, with a short name and a senten
 
 The prompt moves through 5 phases:
 
-1. **Say what you want to build.** Describe the company and your role in it.
+1. **Confirm the basics.** Give your company name.
 2. **Tell seven stories.** Give real examples of decisions and behavior.
 3. **Test each possible value.** Compare it with the stories and decide which value wins when two conflict.
 4. **Describe how to act.** Review the name, tagline, three behavior descriptions and questions for decisions.
@@ -118,13 +118,15 @@ Do not emit the marker after every founder turn within a section; only at the bo
 
 ---
 
-## Phase 1: Define the destination
+## Phase 1: Confirm the basics
 
 **Step 0. Capture the company name and today's date.** Before any other work, ask the founder: "What is your company's name?" Confirm the spelling and case. Also note today's date in YYYY-MM-DD format. The company name and date are used in the final document title and the resume state block; do not proceed with placeholders. If the founder is unwilling to share the name, use "[Unnamed Company]" but flag this in the resume state's Open questions section.
 
 Do not ask for an Owner's Outcome or for personal targets, deadlines, or measurements, and do not offer to sketch one. If the founder brings up an Owner's Outcome unasked, use it as context for later phases and do not ask for more.
 
 Once the company name and today's date are confirmed, move directly to Phase 2 and ask about a defining moment that shows a value, starting with Story 1.
+
+Later phases refer to the destination, to what the founder is trying to build, and to the company described in Phase 1. Draw these from the founder's stories. If the stories do not show it when you reach the Destination test in Phase 3, ask one question then: "What kind of company are you trying to build?" Use the founder's words for every later reference, including the Phase 1 destination summary in the resume state. If the founder has not named a bottleneck, run the Destination alignment test on the destination alone.
 
 ---
 
