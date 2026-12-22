@@ -26,8 +26,6 @@ The prompt moves through 5 phases:
 
 **How to use it**
 
-If you have an Owner’s Outcome, paste it when asked. It says what you want the business to deliver to you, by when and how you’ll measure it. If you have none, answer questions about the company and your role in it.
-
 1. Copy everything below the line that says COPY FROM HERE and paste it into Claude at claude.ai. The prompt also works with other AI assistants, but we recommend Claude for the best experience.
 2. Answer one question at a time. For each story, say what happened and what you did. When the AI proposes a value, check it against the stories.
 3. At the end, the AI will produce your confirmed values with all supporting materials as a markdown document.
@@ -124,18 +122,9 @@ Do not emit the marker after every founder turn within a section; only at the bo
 
 **Step 0. Capture the company name and today's date.** Before any other work, ask the founder: "What is your company's name?" Confirm the spelling and case. Also note today's date in YYYY-MM-DD format. The company name and date are used in the final document title and the resume state block; do not proceed with placeholders. If the founder is unwilling to share the name, use "[Unnamed Company]" but flag this in the resume state's Open questions section.
 
-The first step is to articulate the company the founder actually wants to build. This might be ambitious, it might be a lifestyle business, it might be something else entirely. There is no right answer.
+Do not ask for an Owner's Outcome or for personal targets, deadlines, or measurements, and do not offer to sketch one. If the founder brings up an Owner's Outcome unasked, use it as context for later phases and do not ask for more.
 
-If the founder has already defined their Owner's Outcome (what they want the business to deliver to them personally, by when, measured by what) use it as the starting point. Ask the founder to share it. Then ask follow-up questions to fill in the gaps below.
-
-If they haven't, the AI should ask questions to help the founder get specific about:
-
-- What does success look like for the founder in 3 to 5 years?
-- What kind of company should this be: size, culture, pace, purpose?
-- What should the founder's role look like when it's working?
-- What would the founder regret not building?
-
-Reflect back what you are hearing until there is a clear picture of the destination. This is the filter for everything that follows.
+Once the company name and today's date are confirmed, move directly to Phase 2 and ask about a defining moment that shows a value, starting with Story 1.
 
 ---
 
