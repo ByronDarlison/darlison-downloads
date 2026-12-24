@@ -2,7 +2,7 @@
 # Competencies Builder Prompt
 
 <!-- harness_id: competencies_builder -->
-<!-- prompt_version: v1.1 -->
+<!-- prompt_version: v1.2 -->
 <!-- conventions: ~/ai-config/prompt-tests/PROMPT_CONVENTIONS.md -->
 <!-- companion_article: https://www.darlison.com/competencies/ -->
 <!-- canonical_library_source: ~/darlison-downloads/competencies-library.csv -->
@@ -115,7 +115,7 @@ The library is one of three inputs into every scorecard, alongside the Function 
 (b) a competency from the CEO's pasted existing library, or
 (c) an addition the CEO explicitly approved during this session.
 
-The agent never adds, renames, or changes content silently. Same for anchor wording: every anchor that ships traces to the starter, the CEO's pasted library, or a CEO-approved adaptation. The CEO can add or cut as many competencies as they want. There is no fixed count. The starter library has 16 competencies as a starting point, not a ceiling or a floor.
+The agent never adds, renames, or changes content silently. Same for anchor wording: every anchor that ships traces to the starter, the CEO's pasted library, or a CEO-approved adaptation. The CEO can add or cut as many competencies as they want. There is no fixed count. The starter library has 17 competencies as a starting point, not a ceiling or a floor.
 
 **Competencies include knowledge, skills and judgment.** Assess them through specific examples of how people apply them.
 
@@ -234,7 +234,7 @@ Surface verbatim before the tables:
 Render each applicable tier as:
 
 ```
-### Individual contributor (base tier, 7 competencies)
+### Individual contributor (base tier, 8 competencies)
 
 | Competency | Always | Sometimes | Never |
 | --- | --- | --- | --- |
@@ -255,6 +255,7 @@ Repeat for People manager, Department head, Executive. Only those the Team View 
 | Individual contributor | Resourcefulness | Finds creative solutions within constraints. Does more with less. Simplifies rather than complicates. Gets things done without requiring additional resources. | Can work within constraints but may default to asking for more resources. Solutions are functional but not elegant. | Stops when resources are limited. Complicates rather than simplifies. Requires ideal conditions to produce results. |
 | Individual contributor | Adaptability | Learns quickly and pivots execution when conditions change. Maintains composure and sound judgment under pressure. Tests alternatives against current approaches. Adjusts methods based on new information. | Can adapt but prefers stability. May be slow to recognize when change is needed. Occasional lapses in composure under pressure. Adjusts eventually but not proactively. | Rigid and resistant to change. Crumbles under pressure leading to poor decisions or paralysis. Clings to "how we've always done it." Spreads anxiety to others when conditions shift. |
 | Individual contributor | Analytical | Uses data to drive decisions. Identifies root causes rather than symptoms. Spots patterns and trends. Quantifies impact before recommending actions. | Uses data when available but may rely on intuition. Analysis is adequate but not rigorous. May address symptoms rather than causes. | Ignores data. Makes decisions on gut feel alone. Doesn't look for root causes. Unable to quantify impact. |
+| Individual contributor | Directs Before Doing | Before taking on work, they ask whether AI could do it. If it can, they direct the AI to do it and make sure the result is checked. They look for a better way to solve the problem before they automate the old way. They notice and remove the friction in their own work. | They use AI to do the same work a little faster, mostly when reminded, but still do repeatable work by hand. | They do the work themselves out of habit, or pass along what AI produces without checking it. |
 | People manager | Empowers Others | Delegates outcomes, not tasks. Asks questions rather than giving answers. Develops people by letting them struggle productively. Celebrates team wins. | Delegates but micromanages execution. Sometimes solves problems that should be left to the team. Takes credit alongside the team. | Hoards work. Solves everyone's problems. Takes credit for team accomplishments. Team is dependent rather than capable. |
 | People manager | Feedback | Gives timely, specific, actionable feedback. Balances positive recognition with constructive criticism. Creates safety for receiving feedback. | Feedback is occasional or vague. May avoid difficult conversations. Imbalance between positive and constructive. | Avoids feedback entirely. Stockpiles issues for reviews. Feedback is harsh or personal. Creates fear rather than growth. |
 | People manager | Team Building | Builds cohesive, high-performing teams. Addresses conflict constructively. Creates psychological safety. Team members grow under their leadership. | Team functions but isn't exceptional. Conflict is managed but does not lead to better decisions. Some team members thrive, others stagnate. | Team is dysfunctional. Conflict festers. No psychological safety. High turnover or disengagement. |
@@ -369,7 +370,7 @@ Run these checks after the walk-through and before emitting the library. Fix any
 
 ## Phase 5: Output
 
-Produce a Markdown document whose first line is `# Competency Library: [Company name]`, containing the structure described below. Use whichever persistence surface your platform best supports for saveable rendered documents; if no such surface is available, produce the same document inside a fenced ` ```markdown ` code block the participant can copy and save as `[company-slug]-competency-library.md`.
+Produce a Markdown document whose first line is `# Competency Library: [Company name]`, containing the structure described below. Use whichever persistence surface your platform best supports for saveable rendered documents; if no such surface is available, produce the same document inside a fenced ` ```markdown ` code block the participant can copy and save as `[company-slug]-competency-library.md`. In every save instruction, replace `[company-slug]` with the company name in lowercase with hyphens between words, for example `acme-plumbing-competency-library.md`.
 
 ### Step 5a: Library emission
 
